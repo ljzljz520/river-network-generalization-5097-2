@@ -1,0 +1,283 @@
+{
+  "tool": "tools/recompute_confluences.py",
+  "implementation": "Python 3 standard library only; independent from js/core.js",
+  "sampleId": "valley-three-tributaries-v1",
+  "crs": "VALLEY-LOCAL-3M",
+  "unit": "m",
+  "accuracyM": 3.0,
+  "nodes": [
+    {
+      "id": "C0",
+      "name": "东岔汇口",
+      "stress": "near-collinear",
+      "boundInput": [
+        520,
+        900
+      ],
+      "recomputed": [
+        520.0,
+        900.0
+      ],
+      "derive": {
+        "method": "tributary-mouth-endpoint projection onto host polyline + last-segment intersection",
+        "mouthEndpoint": [
+          520,
+          900
+        ],
+        "projectionDistanceM": 0.0,
+        "intersection": [
+          520.0,
+          900.0
+        ],
+        "hostSegmentIndex": 3
+      },
+      "metrics": {
+        "hostFeature": "T1",
+        "bendDeg": 70.56,
+        "bendRankAmongInteriorVertices": 9,
+        "bendVertexCount": 9,
+        "isMinimumBend": false,
+        "nearCollinearAngleDeg": 177.4,
+        "nearCollinearDeviationFromStraightDeg": 2.6,
+        "isNearCollinear": true
+      },
+      "measured": {
+        "E": 521.6,
+        "N": 898.4,
+        "fullE": 512521.6,
+        "fullN": 3412898.4,
+        "method": "GNSS-RTK 实地实测 + 水道交汇点判读",
+        "quality": "fixed"
+      },
+      "deltaBoundVsRecomputeM": 0.0,
+      "deltaRecomputeVsMeasuredM": 2.26,
+      "deltaBoundVsMeasuredM": 2.26,
+      "fullRecomputed": [
+        512520.0,
+        3412900.0
+      ],
+      "withinAccuracy": true
+    },
+    {
+      "id": "C1",
+      "name": "西沟入青口",
+      "stress": "order-anchor",
+      "boundInput": [
+        760,
+        780
+      ],
+      "recomputed": [
+        760.0,
+        780.0
+      ],
+      "derive": {
+        "method": "tributary-mouth-endpoint projection onto host polyline + last-segment intersection",
+        "mouthEndpoint": [
+          760,
+          780
+        ],
+        "projectionDistanceM": 0.0,
+        "intersection": [
+          760.0,
+          780.0
+        ],
+        "hostSegmentIndex": 7
+      },
+      "metrics": {
+        "hostFeature": "M",
+        "bendDeg": 52.645,
+        "bendRankAmongInteriorVertices": 23,
+        "bendVertexCount": 23,
+        "isMinimumBend": false
+      },
+      "measured": {
+        "E": 758.8,
+        "N": 781.5,
+        "fullE": 512758.8,
+        "fullN": 3412781.5,
+        "method": "GNSS-RTK 实地实测 + 水道交汇点判读",
+        "quality": "fixed"
+      },
+      "deltaBoundVsRecomputeM": 0.0,
+      "deltaRecomputeVsMeasuredM": 1.92,
+      "deltaBoundVsMeasuredM": 1.92,
+      "fullRecomputed": [
+        512760.0,
+        3412780.0
+      ],
+      "withinAccuracy": true
+    },
+    {
+      "id": "C3",
+      "name": "东河入青口",
+      "stress": "min-bend",
+      "boundInput": [
+        900,
+        470
+      ],
+      "recomputed": [
+        900.0,
+        470.0
+      ],
+      "derive": {
+        "method": "tributary-mouth-endpoint projection onto host polyline + last-segment intersection",
+        "mouthEndpoint": [
+          900,
+          470
+        ],
+        "projectionDistanceM": 0.0,
+        "intersection": [
+          900.0,
+          470.0
+        ],
+        "hostSegmentIndex": 14
+      },
+      "metrics": {
+        "hostFeature": "M",
+        "bendDeg": 0.538,
+        "bendRankAmongInteriorVertices": 1,
+        "bendVertexCount": 23,
+        "isMinimumBend": true
+      },
+      "measured": {
+        "E": 901.3,
+        "N": 469.2,
+        "fullE": 512901.3,
+        "fullN": 3412469.2,
+        "method": "GNSS-RTK 实地实测 + 水道交汇点判读",
+        "quality": "fixed"
+      },
+      "deltaBoundVsRecomputeM": 0.0,
+      "deltaRecomputeVsMeasuredM": 1.53,
+      "deltaBoundVsMeasuredM": 1.53,
+      "fullRecomputed": [
+        512900.0,
+        3412470.0
+      ],
+      "withinAccuracy": true
+    }
+  ],
+  "directedOrder": {
+    "expected": [
+      "C0",
+      "C1",
+      "C3"
+    ],
+    "topologicalConfluenceOrder": [
+      "C0",
+      "C1",
+      "C3"
+    ],
+    "kahnFullOrder": [
+      "SRC_H1",
+      "SRC_H2",
+      "SRC_M",
+      "SRC_H3",
+      "C0",
+      "C1",
+      "C3",
+      "OUT_M"
+    ],
+    "pairwiseReachability": {
+      "C0->C1": true,
+      "C1->C3": true
+    },
+    "accepted": true
+  },
+  "geometryAudit": {
+    "roadRiverUnexpectedCrossings": [],
+    "roadRiverAuditPass": true,
+    "ferryCrossingIntersections": [
+      {
+        "crossing": "FX1",
+        "ferry": "F1",
+        "river": "T1",
+        "points": [
+          [
+            560.0,
+            772.0
+          ]
+        ]
+      },
+      {
+        "crossing": "FX2",
+        "ferry": "F2",
+        "river": "T2",
+        "points": [
+          [
+            598.0,
+            846.0
+          ]
+        ]
+      }
+    ],
+    "ferryAuditPass": true,
+    "floodRingClosed": true,
+    "floodRingSharedT3ReverseExact": true,
+    "floodRingVsRivers": [
+      {
+        "river": "M",
+        "crossingCount": 1,
+        "points": [
+          [
+            900.0,
+            470.0
+          ]
+        ]
+      },
+      {
+        "river": "T1",
+        "crossingCount": 0,
+        "points": []
+      },
+      {
+        "river": "T2",
+        "crossingCount": 0,
+        "points": []
+      },
+      {
+        "river": "T3",
+        "crossingCount": 9,
+        "points": [
+          [
+            950.0,
+            482.0
+          ],
+          [
+            1010.0,
+            495.0
+          ],
+          [
+            1080.0,
+            515.0
+          ],
+          [
+            1150.0,
+            540.0
+          ],
+          [
+            1220.0,
+            560.0
+          ],
+          [
+            1290.0,
+            590.0
+          ]
+        ]
+      }
+    ],
+    "riverLengthsM": {
+      "M": 1269.4,
+      "T1": 820.7,
+      "T2": 132.1,
+      "T3": 557.9
+    }
+  },
+  "acceptance": {
+    "recomputeMatchesBoundAndMeasured": true,
+    "nearCollinearAndMinBendPlacement": true,
+    "directedConfluenceOrderAccepted": true,
+    "geometryAuditPass": true,
+    "allPass": true
+  }
+}

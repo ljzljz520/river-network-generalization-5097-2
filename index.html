@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>制图画布 · 三条支流的山谷图</title>
+  <link rel="stylesheet" href="assets/css/app.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">图</div>
+      <div class="brand-text">
+        <h1>制图画布 <span class="brand-sub">Cartographic Canvas · 拓扑保持化简实验台</span></h1>
+        <div class="sample-chip" id="sample-chip">样例加载中…</div>
+      </div>
+    </div>
+    <div class="top-actions">
+      <div class="purpose-switch" role="group" aria-label="切换本次地图用途（几何保持不动）">
+        <button type="button" data-purpose="ferry" class="active" title="高亮 T1/T2 渡口与寻路方案">渡口寻路</button>
+        <button type="button" data-purpose="flood" title="高亮 T3 行政边与东谷防洪区界">防洪行政</button>
+        <button type="button" data-purpose="all" title="同时表达全部专题">综合表达</button>
+      </div>
+      <button type="button" class="btn" id="btn-diagram">操作图</button>
+      <button type="button" class="btn ghost" id="btn-source">原始输入</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside class="left-panel" aria-label="图层与化简设置">
+      <section class="card">
+        <h2>绘制图层 <span class="h2-note">点行选择要素</span></h2>
+        <div id="layer-list" class="layer-list"></div>
+        <div class="control-row">
+          <label for="stroke-scale">线条粗细</label>
+          <input type="range" id="stroke-scale" min="0.6" max="2.4" step="0.1" value="1" />
+          <span class="range-val" id="stroke-scale-val">1.0×</span>
+        </div>
+        <label class="check-line"><input type="checkbox" id="toggle-labels" checked /> 地名与节点注记</label>
+        <label class="check-line"><input type="checkbox" id="toggle-grid" checked /> 坐标网</label>
+      </section>
+
+      <section class="card">
+        <h2>河段化简 <span class="h2-note">同容差对照</span></h2>
+        <div class="segmented" role="group" aria-label="化简方法">
+          <button type="button" data-method="locked" class="active">拓扑锁点</button>
+          <button type="button" data-method="naive">误差最小化</button>
+        </div>
+        <label class="slider-label" for="eps-slider">Douglas–Peucker 容差 ε = <b id="eps-val">80</b> m</label>
+        <input type="range" id="eps-slider" min="0" max="160" step="5" value="80" />
+        <div class="preset-row" id="eps-presets">
+          <button type="button" data-eps="0">原始 0</button>
+          <button type="button" data-eps="20">1:1万</button>
+          <button type="button" data-eps="45">1:2.5万</button>
+          <button type="button" data-eps="80" class="active">1:5万</button>
+          <button type="button" data-eps="140">1:10万</button>
+        </div>
+        <div class="edit-row">
+          <button type="button" id="btn-edit-locks" class="btn toggle-btn" aria-pressed="false">拖动保留点</button>
+          <button type="button" id="btn-reset-overrides" class="btn ghost">复位节点位置</button>
+        </div>
+        <p class="hint" id="generalize-hint">拓扑锁点法把 C0/C1/C3 交汇节点、F1/F2 渡口和共享段端点设为强制锚点，再做分段 DP；切换到“误差最小化”可对照纯 DP + 短段剔除 + 顶点吸附的结果。</p>
+      </section>
+
+      <section class="card purpose-card">
+        <h2>本次地图用途</h2>
+        <p class="purpose-desc" id="purpose-desc"></p>
+        <div class="geo-lock-badge">🔒 切换用途只改专题表达，几何与化简状态保持不动</div>
+      </section>
+    </aside>
+
+    <section class="stage-column">
+      <div class="stage" id="stage">
+        <svg id="map" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="三条支流的山谷图画布"></svg>
+        <div class="zoom-ctrl">
+          <button type="button" id="zoom-in" title="放大流域">＋</button>
+          <button type="button" id="zoom-out" title="缩小流域">－</button>
+          <button type="button" id="zoom-reset" title="复位到全流域">⤢</button>
+        </div>
+        <div class="stage-badges" id="stage-badges"></div>
+        <div class="route-card" id="route-card"></div>
+        <div class="toast" id="toast" role="status"></div>
+        <div class="load-error hidden" id="load-error">
+          <b>样例数据加载失败</b>
+          <p>请用本地静态服务器启动画布后再访问（直接双击 index.html 时浏览器会阻止读取 data/ 下的 GeoJSON）：</p>
+          <pre>./start.sh
+# 或
+python3 -m http.server 8000
+# 然后打开 http://localhost:8000/</pre>
+        </div>
+      </div>
+      <div class="statusbar">
+        <span id="st-coord">E —, N —</span>
+        <span id="st-scale">视窗比例尺 —</span>
+        <span id="st-view">视窗 —</span>
+        <span id="st-model">—</span>
+        <span class="status-spacer"></span>
+        <span class="st-hint">滚轮缩放流域 · 拖拽平移 · 点击节点/图层双向选择</span>
+      </div>
+    </section>
+
+    <aside class="right-panel" aria-label="交汇节点与验收面板">
+      <section class="card node-card">
+        <h2>交汇节点位置 <span class="h2-note">绑定原始输入</span></h2>
+        <div id="node-list" class="node-list"></div>
+      </section>
+      <section class="card tabs-card">
+        <div class="tabs" role="tablist">
+          <button type="button" class="tab-btn active" data-tab="accept" role="tab">简化验收</button>
+          <button type="button" class="tab-btn" data-tab="recompute" role="tab">独立复算</button>
+          <button type="button" class="tab-btn" data-tab="route" role="tab">渡口寻路</button>
+          <button type="button" class="tab-btn" data-tab="guide" role="tab">操作指南</button>
+        </div>
+        <div class="tab-body" id="tab-accept"></div>
+        <div class="tab-body hidden" id="tab-recompute"></div>
+        <div class="tab-body hidden" id="tab-route"></div>
+        <div class="tab-body hidden" id="tab-guide"></div>
+      </section>
+    </aside>
+  </main>
+
+  <div class="modal hidden" id="diagram-modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog modal-wide" role="dialog" aria-modal="true" aria-label="交汇节点位置操作图">
+      <div class="modal-head">
+        <h3>操作图 · 三条支流山谷图的交汇节点位置</h3>
+        <button type="button" class="modal-x" data-close-modal aria-label="关闭">×</button>
+      </div>
+      <div class="modal-body diagram-body">
+        <img id="diagram-img" alt="三条支流山谷图操作图：标注 C0、C1、C3 三个交汇节点位置" />
+        <p class="diagram-path">文件：<code>docs/operation-guide.svg</code>（由 <code>tools/make_operation_diagram.py</code> 从原始素材生成）</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal hidden" id="source-modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-label="原始输入素材">
+      <div class="modal-head">
+        <h3 id="source-title">原始输入素材</h3>
+        <button type="button" class="modal-x" data-close-modal aria-label="关闭">×</button>
+      </div>
+      <div class="modal-body">
+        <p class="source-note">权威原始输入：<code>data/valley_three_tributaries.geojson</code>（坐标系 VALLEY-LOCAL-3M，单位米）。交汇节点位置与该文件中的 Point 要素及河线顶点绑定。</p>
+        <pre id="source-pre"></pre>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/core.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

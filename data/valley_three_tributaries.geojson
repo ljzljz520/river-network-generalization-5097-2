@@ -1,0 +1,331 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "sampleId": "valley-three-tributaries-v1",
+    "title": "三条支流的山谷图（第一份可操作样例）",
+    "description": "山谷小图仅保留三段支流：T1 西沟河与 T2 东岔短支承担渡口寻路（F1/F2 两处渡口），T3 东河的河段同时是东谷防洪区的行政边（与防洪区环界共享几何）。C0 为短支 T2 的独立汇水口，并与 T1 上段构成近共线对（夹角约 177.4°）；T1 下游在 C0 急转南下；C3 位于干流弯折最小处（转折角约 0.54°，23 个内部顶点中排名第 1）。",
+    "crs": {
+      "name": "VALLEY-LOCAL-3M",
+      "type": "projected-local",
+      "unit": "m",
+      "axis": ["E", "N"],
+      "originE": 512000,
+      "originN": 3412000,
+      "note": "文件坐标为山谷局部坐标；地图全坐标 = (originE + E, originN + N)，单位米。"
+    },
+    "extent": { "minE": 0, "maxE": 1500, "minN": 0, "maxN": 1200 },
+    "version": "1.1.0",
+    "source": "样例素材 valley-three-tributaries-v1（制图画布内置原始输入）",
+    "roles": {
+      "T1": "ferry-route",
+      "T2": "ferry-route-short",
+      "T3": "flood-control-admin-edge",
+      "M": "main-stem"
+    },
+    "confluenceSpecs": [
+      {
+        "id": "C0",
+        "name": "东岔汇口",
+        "kind": "short-tributary-independent-mouth + near-collinear-pair",
+        "at": { "feature": "T1", "vertex": 4 },
+        "mouthOf": "T2",
+        "pairOccurrences": [["T1", 4], ["T2", 3]],
+        "stress": "near-collinear",
+        "expectedLineAngleDeg": 177.4
+      },
+      {
+        "id": "C1",
+        "name": "西沟入青口",
+        "kind": "tributary-mouth-on-main",
+        "at": { "feature": "M", "vertex": 8 },
+        "mouthOf": "T1",
+        "pairOccurrences": [["M", 8], ["T1", 10]],
+        "stress": "order-anchor"
+      },
+      {
+        "id": "C3",
+        "name": "东河入青口",
+        "kind": "tributary-mouth-on-main + min-bend-placement",
+        "at": { "feature": "M", "vertex": 15 },
+        "mouthOf": "T3",
+        "pairOccurrences": [["M", 15], ["T3", 8]],
+        "stress": "min-bend",
+        "expectedBendDeg": 0.54
+      }
+    ],
+    "networkReaches": [
+      { "id": "R_T1U", "feature": "T1", "fromVertex": 0, "toVertex": 4, "from": "SRC_H1", "to": "C0", "flow": 1 },
+      { "id": "R_T2", "feature": "T2", "fromVertex": 0, "toVertex": 3, "from": "SRC_H2", "to": "C0", "flow": 1 },
+      { "id": "R_T1D", "feature": "T1", "fromVertex": 4, "toVertex": 10, "from": "C0", "to": "C1", "flow": 1 },
+      { "id": "R_MU", "feature": "M", "fromVertex": 0, "toVertex": 8, "from": "SRC_M", "to": "C1", "flow": 1 },
+      { "id": "R_MM", "feature": "M", "fromVertex": 8, "toVertex": 15, "from": "C1", "to": "C3", "flow": 1 },
+      { "id": "R_T3", "feature": "T3", "fromVertex": 0, "toVertex": 8, "from": "SRC_H3", "to": "C3", "flow": 1 },
+      { "id": "R_MD", "feature": "M", "fromVertex": 15, "toVertex": 24, "from": "C3", "to": "OUT_M", "flow": 1 }
+    ],
+    "expectedConfluenceOrder": ["C0", "C1", "C3"],
+    "odPairs": [
+      { "id": "VN-VS", "from": "VN", "to": "VS", "label": "北塬村 → 南川村" },
+      { "id": "VW-VN", "from": "VW", "to": "VN", "label": "西坡村 → 北塬村" },
+      { "id": "VN-VW", "from": "VN", "to": "VW", "label": "北塬村 → 西坡村" }
+    ],
+    "generalizationDefaults": {
+      "epsM": 80,
+      "naiveSnapTolM": 30,
+      "naiveCollinearMergeAngleDeg": 8,
+      "naiveMinTributaryLengthM": 140,
+      "strokeScale": 1
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "M",
+      "properties": { "id": "M", "layer": "water", "kind": "main-stem", "name": "青溪干流", "flowDirection": "北 → 南" },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [985, 1185], [958, 1128], [928, 1072], [902, 1018], [878, 962],
+          [848, 912], [812, 862], [788, 818], [760, 780], [774, 732],
+          [792, 688], [817, 648], [847, 608], [874, 562], [888, 518],
+          [900, 470], [913, 420], [930, 372], [940, 322], [952, 272],
+          [960, 222], [972, 172], [980, 122], [990, 72], [996, 20]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "T1",
+      "properties": { "id": "T1", "layer": "water", "kind": "tributary", "name": "西沟河（西支）", "role": "ferry-route", "ferryVertex": 7, "flowDirection": "西北 → 东南 → 南" },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [120, 1120], [230, 1075], [330, 1025], [430, 970], [520, 900],
+          [505, 855], [520, 800], [560, 772], [620, 752], [690, 752],
+          [760, 780]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "T2",
+      "properties": { "id": "T2", "layer": "water", "kind": "tributary-short", "name": "东岔短支", "role": "ferry-route-short", "ferryVertex": 1, "mouthNode": "C0", "flowDirection": "东北 → 西南" },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [628, 824], [598, 846], [561, 871], [520, 900]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "T3",
+      "properties": { "id": "T3", "layer": "water", "kind": "tributary", "name": "东河（防洪区行政边）", "role": "flood-control-admin-edge", "mouthNode": "C3", "flowDirection": "东 → 西" },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [1430, 640], [1360, 610], [1290, 590], [1220, 560], [1150, 540],
+          [1080, 515], [1010, 495], [950, 482], [900, 470]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FCZ",
+      "properties": {
+        "id": "FCZ",
+        "layer": "admin",
+        "kind": "flood-control-zone",
+        "name": "东谷防洪区",
+        "adminEdge": "T3",
+        "sharedSegment": { "feature": "T3", "ringIndexStart": 0, "ringIndexEnd": 8, "orientation": "reverse" },
+        "closure": "ring[19] === ring[0] === C3"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [900, 470], [950, 482], [1010, 495], [1080, 515], [1150, 540],
+            [1220, 560], [1290, 590], [1360, 610], [1430, 640], [1480, 700],
+            [1470, 790], [1410, 860], [1320, 905], [1210, 900], [1120, 855],
+            [1050, 790], [1000, 720], [975, 640], [950, 560], [900, 470]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "C0",
+      "properties": {
+        "id": "C0", "layer": "node", "kind": "confluence", "name": "东岔汇口",
+        "boundInput": "valley_three_tributaries.geojson#C0",
+        "binds": { "primaryFeature": "T2", "features": ["T1", "T2"], "occurrences": [{ "feature": "T1", "vertex": 4 }, { "feature": "T2", "vertex": 3 }] },
+        "note": "短支流 T2 的独立汇水口；T1 上段与 T2 在此近共线（约 177.4°），T1 下游急转南下"
+      },
+      "geometry": { "type": "Point", "coordinates": [520, 900] }
+    },
+    {
+      "type": "Feature",
+      "id": "C1",
+      "properties": {
+        "id": "C1", "layer": "node", "kind": "confluence", "name": "西沟入青口",
+        "boundInput": "valley_three_tributaries.geojson#C1",
+        "binds": { "primaryFeature": "T1", "features": ["M", "T1"], "occurrences": [{ "feature": "M", "vertex": 8 }, { "feature": "T1", "vertex": 10 }] },
+        "note": "T1 西沟河汇入青溪干流的汇口，有向次序锚点"
+      },
+      "geometry": { "type": "Point", "coordinates": [760, 780] }
+    },
+    {
+      "type": "Feature",
+      "id": "C3",
+      "properties": {
+        "id": "C3", "layer": "node", "kind": "confluence", "name": "东河入青口",
+        "boundInput": "valley_three_tributaries.geojson#C3",
+        "binds": { "primaryFeature": "T3", "features": ["M", "T3", "FCZ"], "occurrences": [{ "feature": "M", "vertex": 15 }, { "feature": "T3", "vertex": 8 }, { "feature": "FCZ", "ringIndex": 0 }] },
+        "note": "T3 东河汇入口，同时是防洪区行政边的闭合端点；位于干流弯折最小处（转折角约 0.54°）"
+      },
+      "geometry": { "type": "Point", "coordinates": [900, 470] }
+    },
+    {
+      "type": "Feature",
+      "id": "F1",
+      "properties": {
+        "id": "F1", "layer": "ferry", "kind": "ferry", "name": "西沟渡口",
+        "onFeature": "T1", "vertex": 7, "crossing": "FX1",
+        "edgeNodes": ["L_F1A", "L_F1B"],
+        "role": "ferry-route", "note": "T1 段承担渡口寻路"
+      },
+      "geometry": { "type": "Point", "coordinates": [560, 772] }
+    },
+    {
+      "type": "Feature",
+      "id": "F2",
+      "properties": {
+        "id": "F2", "layer": "ferry", "kind": "ferry", "name": "东岔渡口",
+        "onFeature": "T2", "vertex": 1, "crossing": "FX2",
+        "edgeNodes": ["L_F2A", "L_F2B"],
+        "role": "ferry-route-short", "note": "短支 T2 段承担渡口寻路"
+      },
+      "geometry": { "type": "Point", "coordinates": [598, 846] }
+    },
+    {
+      "type": "Feature",
+      "id": "FX1",
+      "properties": { "id": "FX1", "layer": "ferry-crossing", "kind": "ferry-crossing", "ferry": "F1" },
+      "geometry": { "type": "LineString", "coordinates": [[569, 785], [560, 772], [551, 759]] }
+    },
+    {
+      "type": "Feature",
+      "id": "FX2",
+      "properties": { "id": "FX2", "layer": "ferry-crossing", "kind": "ferry-crossing", "ferry": "F2" },
+      "geometry": { "type": "LineString", "coordinates": [[608, 859], [598, 846], [588, 833]] }
+    },
+    {
+      "type": "Feature",
+      "id": "VN",
+      "properties": { "id": "VN", "layer": "settlement", "kind": "settlement", "name": "北塬村" },
+      "geometry": { "type": "Point", "coordinates": [706, 1006] }
+    },
+    {
+      "type": "Feature",
+      "id": "VW",
+      "properties": { "id": "VW", "layer": "settlement", "kind": "settlement", "name": "西坡村" },
+      "geometry": { "type": "Point", "coordinates": [252, 976] }
+    },
+    {
+      "type": "Feature",
+      "id": "VS",
+      "properties": { "id": "VS", "layer": "settlement", "kind": "settlement", "name": "南川村" },
+      "geometry": { "type": "Point", "coordinates": [428, 636] }
+    },
+    {
+      "type": "Feature",
+      "id": "JN",
+      "properties": { "id": "JN", "layer": "road-node", "kind": "junction", "name": "北岔路口" },
+      "geometry": { "type": "Point", "coordinates": [668, 952] }
+    },
+    {
+      "type": "Feature",
+      "id": "J0",
+      "properties": { "id": "J0", "layer": "road-node", "kind": "junction", "name": "谷口路口" },
+      "geometry": { "type": "Point", "coordinates": [470, 876] }
+    },
+    {
+      "type": "Feature",
+      "id": "J1",
+      "properties": { "id": "J1", "layer": "road-node", "kind": "junction", "name": "南渡路口" },
+      "geometry": { "type": "Point", "coordinates": [520, 700] }
+    },
+    {
+      "type": "Feature",
+      "id": "L_F1A",
+      "properties": { "id": "L_F1A", "layer": "road-node", "kind": "landing", "name": "西沟渡口北岸码头" },
+      "geometry": { "type": "Point", "coordinates": [569, 785] }
+    },
+    {
+      "type": "Feature",
+      "id": "L_F1B",
+      "properties": { "id": "L_F1B", "layer": "road-node", "kind": "landing", "name": "西沟渡口南岸码头" },
+      "geometry": { "type": "Point", "coordinates": [551, 759] }
+    },
+    {
+      "type": "Feature",
+      "id": "L_F2A",
+      "properties": { "id": "L_F2A", "layer": "road-node", "kind": "landing", "name": "东岔渡口北岸码头" },
+      "geometry": { "type": "Point", "coordinates": [608, 859] }
+    },
+    {
+      "type": "Feature",
+      "id": "L_F2B",
+      "properties": { "id": "L_F2B", "layer": "road-node", "kind": "landing", "name": "东岔渡口楔形岸码头" },
+      "geometry": { "type": "Point", "coordinates": [588, 833] }
+    },
+    {
+      "type": "Feature",
+      "id": "RD-VN-JN",
+      "properties": { "id": "RD-VN-JN", "layer": "road", "kind": "road", "a": "VN", "b": "JN", "name": "北塬村—北岔路" },
+      "geometry": { "type": "LineString", "coordinates": [[706, 1006], [690, 968], [668, 952]] }
+    },
+    {
+      "type": "Feature",
+      "id": "RD-JN-F2A",
+      "properties": { "id": "RD-JN-F2A", "layer": "road", "kind": "road", "a": "JN", "b": "L_F2A", "name": "北岔路—东岔北岸码头" },
+      "geometry": { "type": "LineString", "coordinates": [[668, 952], [660, 905], [636, 878], [608, 859]] }
+    },
+    {
+      "type": "Feature",
+      "id": "RD-JN-F1A",
+      "properties": { "id": "RD-JN-F1A", "layer": "road", "kind": "road", "a": "JN", "b": "L_F1A", "name": "北岔路—西沟北岸码头（绕东谷口）" },
+      "geometry": { "type": "LineString", "coordinates": [[668, 952], [700, 900], [712, 840], [690, 790], [640, 772], [569, 785]] }
+    },
+    {
+      "type": "Feature",
+      "id": "RD-F2B-F1A",
+      "properties": { "id": "RD-F2B-F1A", "layer": "road", "kind": "road", "a": "L_F2B", "b": "L_F1A", "name": "东岔楔形岸—西沟北岸联络道" },
+      "geometry": { "type": "LineString", "coordinates": [[588, 833], [612, 815], [636, 798], [628, 778], [569, 785]] }
+    },
+    {
+      "type": "Feature",
+      "id": "RD-J0-F1B",
+      "properties": { "id": "RD-J0-F1B", "layer": "road", "kind": "road", "a": "J0", "b": "L_F1B", "name": "谷口—西沟南岸码头" },
+      "geometry": { "type": "LineString", "coordinates": [[470, 876], [482, 832], [502, 792], [551, 759]] }
+    },
+    {
+      "type": "Feature",
+      "id": "RD-VW-J0",
+      "properties": { "id": "RD-VW-J0", "layer": "road", "kind": "road", "a": "VW", "b": "J0", "name": "西坡村—谷口" },
+      "geometry": { "type": "LineString", "coordinates": [[252, 976], [340, 940], [470, 876]] }
+    },
+    {
+      "type": "Feature",
+      "id": "RD-F1B-J1",
+      "properties": { "id": "RD-F1B-J1", "layer": "road", "kind": "road", "a": "L_F1B", "b": "J1", "name": "西沟南岸码头—南渡路口" },
+      "geometry": { "type": "LineString", "coordinates": [[551, 759], [536, 732], [520, 700]] }
+    },
+    {
+      "type": "Feature",
+      "id": "RD-J1-VS",
+      "properties": { "id": "RD-J1-VS", "layer": "road", "kind": "road", "a": "J1", "b": "VS", "name": "南渡路口—南川村" },
+      "geometry": { "type": "LineString", "coordinates": [[520, 700], [485, 672], [455, 650], [428, 636]] }
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "dataset": "三条支流的山谷图 · 交汇节点实测成果（示例素材）",
+  "sampleId": "valley-three-tributaries-v1",
+  "crs": "VALLEY-LOCAL-3M",
+  "unit": "m",
+  "axis": ["E", "N"],
+  "originE": 512000,
+  "originN": 3412000,
+  "measurement": "GNSS-RTK 实地实测 + 水道交汇点判读",
+  "accuracyM": 3.0,
+  "note": "实测坐标为山谷局部坐标；全坐标 = 原点 + 局部坐标。独立复算结果见 data/confluence_recompute.json。",
+  "measured": [
+    {
+      "id": "C0",
+      "name": "东岔汇口（短支 T2 独立汇水口）",
+      "E": 521.6,
+      "N": 898.4,
+      "fullE": 512521.6,
+      "fullN": 3412898.4,
+      "measuredAt": "2026-11-18",
+      "quality": "fixed",
+      "remarks": "T1 上段与 T2 近共线，现场以汇水线交点为准"
+    },
+    {
+      "id": "C1",
+      "name": "西沟入青口",
+      "E": 758.8,
+      "N": 781.5,
+      "fullE": 512758.8,
+      "fullN": 3412781.5,
+      "measuredAt": "2026-11-18",
+      "quality": "fixed",
+      "remarks": "T1 入干流，河弯内侧"
+    },
+    {
+      "id": "C3",
+      "name": "东河入青口（防洪区行政边闭合端）",
+      "E": 901.3,
+      "N": 469.2,
+      "fullE": 512901.3,
+      "fullN": 3412469.2,
+      "measuredAt": "2026-11-19",
+      "quality": "fixed",
+      "remarks": "干流顺直段（弯折最小处），与防洪区界桩重合"
+    }
+  ]
+}

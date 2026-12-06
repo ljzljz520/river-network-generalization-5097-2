@@ -1,0 +1,17 @@
+{
+  "name": "cartographic-canvas-valley-three-tributaries",
+  "version": "1.1.0",
+  "private": true,
+  "description": "制图画布：三条支流山谷图（拓扑锁点 vs 误差最小化、有向汇流验收、渡口寻路、双向选择）。纯原生 HTML/CSS/JS，无构建依赖。",
+  "scripts": {
+    "start": "bash start.sh",
+    "serve": "python3 -m http.server 8000 --bind 127.0.0.1",
+    "test": "node tests/run_checks.js",
+    "recompute": "python3 tools/recompute_confluences.py",
+    "diagram": "python3 tools/make_operation_diagram.py"
+  },
+  "engines": {
+    "node": ">=16",
+    "python": ">=3.8"
+  }
+}

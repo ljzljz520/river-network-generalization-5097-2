@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1000" width="1440" height="1000" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" role="img" aria-label="三条支流山谷图交汇节点位置操作图">
+  <rect width="1440" height="1000" fill="#eef1f4"/>
+  <rect x="0.0" y="0.0" width="1440.0" height="1000.0" rx="0" fill="#eef1f4" opacity="1.0"/>
+  <text x="24.0" y="46.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="29" font-weight="800" fill="#163f5e" text-anchor="start" font-style="normal">三条支流的山谷图 · 交汇节点位置操作图</text>
+  <text x="24.0" y="74.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="400" fill="#4b5563" text-anchor="start" font-style="normal">样例 valley-three-tributaries-v1 ｜ 坐标系 VALLEY-LOCAL-3M（单位 m，全坐标=原点+局部）｜ 红色编号即 C0 / C1 / C3 交汇节点，位置与原始 GeoJSON 绑定</text>
+  <rect x="1140.0" y="22.0" width="276.0" height="34.0" rx="999" fill="#e7f6ec" stroke="#a7d8b8" stroke-width="1" opacity="1.0"/>
+  <text x="1278.0" y="44.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="700" fill="#15803d" text-anchor="middle" font-style="normal">Python 独立复算 ALL PASS · 精度 ±3 m</text>
+  <rect x="24.0" y="100.0" width="1016.0" height="800.0" rx="12" fill="#f4f8fb" stroke="#c4cdd8" stroke-width="1" opacity="1.0"/>
+  <line x1="57.0" y1="114.0" x2="57.0" y2="886.0" stroke="#b9c8d6" stroke-width="1" stroke-dasharray="2 7" stroke-linecap="round" opacity="0.6"/>
+  <text x="60.0" y="882.0" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="10" font-weight="400" fill="#8aa0b3" text-anchor="start" font-style="normal">E0</text>
+  <line x1="183.7" y1="114.0" x2="183.7" y2="886.0" stroke="#b9c8d6" stroke-width="1" stroke-dasharray="2 7" stroke-linecap="round" opacity="0.6"/>
+  <text x="186.7" y="882.0" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="10" font-weight="400" fill="#8aa0b3" text-anchor="start" font-style="normal">E200</text>
+  <line x1="310.3" y1="114.0" x2="310.3" y2="886.0" stroke="#b9c8d6" stroke-width="1" stroke-dasharray="2 7" stroke-linecap="round" opacity="0.6"/>
+  <text x="313.3" y="882.0" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="10" font-weight="400" fill="#8aa0b3" text-anchor="start" font-style="normal">E400</text>
+  <line x1="437.0" y1="114.0" x2="437.0" y2="886.0" stroke="#b9c8d6" stroke-width="1" stroke-dasharray="2 7" stroke-linecap="round" opacity="0.6"/>
+  <text x="440.0" y="882.0" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="10" font-weight="400" fill="#8aa0b3" text-anchor="start" font-style="normal">E600</text>
+  <line x1="563.7" y1="114.0" x2="563.7" y2="886.0" stroke="#b9c8d6" stroke-width="1" stroke-dasharray="2 7" stroke-linecap="round" opacity="0.6"/>
+  <text x="566.7" y="882.0" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="10" font-weight="400" fill="#8aa0b3" text-anchor="start" font-style="normal">E800</text>
+  <line x1="690.3" y1="114.0" x2="690.3" y2="886.0" stroke="#b9c8d6" stroke-width="1" stroke-dasharray="2 7" stroke-linecap="round" opacity="0.6"/>
+  <text x="693.3" y="882.0" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="10" font-weight="400" fill="#8aa0b3" text-anchor="start" font-style="normal">E1000</text>
+  <line x1="817.0" y1="114.0" x2="817.0" y2="886.0" stroke="#b9c8d6" stroke-width="1" stroke-dasharray="2 7" stroke-linecap="round" opacity="0.6"/>
+  <text x="820.0" y="882.0" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="10" font-weight="400" fill="#8aa0b3" text-anchor="start" font-style="normal">E1200</text>
+  <line x1="943.7" y1="114.0" x2="943.7" y2="886.0" stroke="#b9c8d6" stroke-width="1" stroke-dasharray="2 7" stroke-linecap="round" opacity="0.6"/>
+  <text x="946.7" y="882.0" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="10" font-weight="400" fill="#8aa0b3" text-anchor="start" font-style="normal">E1400</text>
+  <line x1="38.0" y1="880.0" x2="1026.0" y2="880.0" stroke="#b9c8d6" stroke-width="1" stroke-dasharray="2 7" stroke-linecap="round" opacity="0.6"/>
+  <text x="42.0" y="876.0" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="10" font-weight="400" fill="#8aa0b3" text-anchor="start" font-style="normal">N0</text>
+  <line x1="38.0" y1="753.3" x2="1026.0" y2="753.3" stroke="#b9c8d6" stroke-width="1" stroke-dasharray="2 7" stroke-linecap="round" opacity="0.6"/>
+  <text x="42.0" y="749.3" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="10" font-weight="400" fill="#8aa0b3" text-anchor="start" font-style="normal">N200</text>
+  <line x1="38.0" y1="626.7" x2="1026.0" y2="626.7" stroke="#b9c8d6" stroke-width="1" stroke-dasharray="2 7" stroke-linecap="round" opacity="0.6"/>
+  <text x="42.0" y="622.7" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="10" font-weight="400" fill="#8aa0b3" text-anchor="start" font-style="normal">N400</text>
+  <line x1="38.0" y1="500.0" x2="1026.0" y2="500.0" stroke="#b9c8d6" stroke-width="1" stroke-dasharray="2 7" stroke-linecap="round" opacity="0.6"/>
+  <text x="42.0" y="496.0" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="10" font-weight="400" fill="#8aa0b3" text-anchor="start" font-style="normal">N600</text>
+  <line x1="38.0" y1="373.3" x2="1026.0" y2="373.3" stroke="#b9c8d6" stroke-width="1" stroke-dasharray="2 7" stroke-linecap="round" opacity="0.6"/>
+  <text x="42.0" y="369.3" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="10" font-weight="400" fill="#8aa0b3" text-anchor="start" font-style="normal">N800</text>
+  <line x1="38.0" y1="246.7" x2="1026.0" y2="246.7" stroke="#b9c8d6" stroke-width="1" stroke-dasharray="2 7" stroke-linecap="round" opacity="0.6"/>
+  <text x="42.0" y="242.7" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="10" font-weight="400" fill="#8aa0b3" text-anchor="start" font-style="normal">N1000</text>
+  <line x1="38.0" y1="120.0" x2="1026.0" y2="120.0" stroke="#b9c8d6" stroke-width="1" stroke-dasharray="2 7" stroke-linecap="round" opacity="0.6"/>
+  <text x="42.0" y="116.0" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="10" font-weight="400" fill="#8aa0b3" text-anchor="start" font-style="normal">N1200</text>
+  <path d="M627.0,582.3L658.7,574.7L696.7,566.5L741.0,553.8L785.3,538.0L829.7,525.3L874.0,506.3L918.3,493.7L962.7,474.7L994.3,436.7L988.0,379.7L950.0,335.3L893.0,306.8L823.3,310.0L766.3,338.5L722.0,379.7L690.3,424.0L674.5,474.7L658.7,525.3L627.0,582.3Z" fill="rgba(217,119,6,0.13)" stroke-linejoin="round" opacity="1.0"/>
+  <path d="M962.7,474.7L994.3,436.7L988.0,379.7L950.0,335.3L893.0,306.8L823.3,310.0L766.3,338.5L722.0,379.7L690.3,424.0L674.5,474.7L658.7,525.3L627.0,582.3" fill="none" stroke="#b45309" stroke-width="2.8" stroke-dasharray="9 5" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+  <path d="M504.1,242.9L494.0,266.9L480.1,277.1" fill="none" stroke="#ffffff" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+  <path d="M504.1,242.9L494.0,266.9L480.1,277.1" fill="none" stroke="#6b5b47" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+  <path d="M480.1,277.1L475.0,306.8L459.8,323.9L442.1,336.0" fill="none" stroke="#ffffff" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+  <path d="M480.1,277.1L475.0,306.8L459.8,323.9L442.1,336.0" fill="none" stroke="#6b5b47" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+  <path d="M480.1,277.1L500.3,310.0L507.9,348.0L494.0,379.7L462.3,391.1L417.4,382.8" fill="none" stroke="#ffffff" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+  <path d="M480.1,277.1L500.3,310.0L507.9,348.0L494.0,379.7L462.3,391.1L417.4,382.8" fill="none" stroke="#6b5b47" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+  <path d="M429.4,352.4L444.6,363.8L459.8,374.6L454.7,387.3L417.4,382.8" fill="none" stroke="#ffffff" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+  <path d="M429.4,352.4L444.6,363.8L459.8,374.6L454.7,387.3L417.4,382.8" fill="none" stroke="#6b5b47" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+  <path d="M354.7,325.2L362.3,353.1L374.9,378.4L406.0,399.3" fill="none" stroke="#ffffff" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+  <path d="M354.7,325.2L362.3,353.1L374.9,378.4L406.0,399.3" fill="none" stroke="#6b5b47" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+  <path d="M216.6,261.9L272.3,284.7L354.7,325.2" fill="none" stroke="#ffffff" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+  <path d="M216.6,261.9L272.3,284.7L354.7,325.2" fill="none" stroke="#6b5b47" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+  <path d="M406.0,399.3L396.5,416.4L386.3,436.7" fill="none" stroke="#ffffff" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+  <path d="M406.0,399.3L396.5,416.4L386.3,436.7" fill="none" stroke="#6b5b47" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+  <path d="M386.3,436.7L364.2,454.4L345.2,468.3L328.1,477.2" fill="none" stroke="#ffffff" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+  <path d="M386.3,436.7L364.2,454.4L345.2,468.3L328.1,477.2" fill="none" stroke="#6b5b47" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+  <path d="M417.4,382.8L411.7,391.1L406.0,399.3" fill="none" stroke="#7c3aed" stroke-width="2.4" stroke-dasharray="7 5" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+  <path d="M442.1,336.0L435.7,344.2L429.4,352.4" fill="none" stroke="#7c3aed" stroke-width="2.4" stroke-dasharray="7 5" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+  <path d="M680.8,129.5L663.7,165.6L644.7,201.1L628.3,235.3L613.1,270.7L594.1,302.4L571.3,334.1L556.1,361.9L538.3,386.0L547.2,416.4L558.6,444.3L574.4,469.6L593.4,494.9L610.5,524.1L619.4,551.9L627.0,582.3L635.2,614.0L646.0,644.4L652.3,676.1L659.9,707.7L665.0,739.4L672.6,771.1L677.7,802.7L684.0,834.4L687.8,867.3" fill="none" stroke="#ffffff" stroke-width="7.6" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+  <path d="M680.8,129.5L663.7,165.6L644.7,201.1L628.3,235.3L613.1,270.7L594.1,302.4L571.3,334.1L556.1,361.9L538.3,386.0L547.2,416.4L558.6,444.3L574.4,469.6L593.4,494.9L610.5,524.1L619.4,551.9L627.0,582.3L635.2,614.0L646.0,644.4L652.3,676.1L659.9,707.7L665.0,739.4L672.6,771.1L677.7,802.7L684.0,834.4L687.8,867.3" fill="none" stroke="#0f4c81" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+  <polygon points="598.6,294.9 603.2,281.8 607.9,284.6" fill="#0f4c81" opacity="0.9"/>
+  <path d="M133.0,170.7L202.7,199.2L266.0,230.8L329.3,265.7L386.3,310.0L376.8,338.5L386.3,373.3L411.7,391.1L449.7,403.7L494.0,403.7L538.3,386.0" fill="none" stroke="#ffffff" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+  <path d="M133.0,170.7L202.7,199.2L266.0,230.8L329.3,265.7L386.3,310.0L376.8,338.5L386.3,373.3L411.7,391.1L449.7,403.7L494.0,403.7L538.3,386.0" fill="none" stroke="#1f6fb2" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+  <polygon points="388.9,312.0 376.5,305.9 379.9,301.5" fill="#1f6fb2" opacity="0.9"/>
+  <path d="M454.7,358.1L435.7,344.2L412.3,328.4L386.3,310.0" fill="none" stroke="#ffffff" stroke-width="7.0" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+  <path d="M454.7,358.1L435.7,344.2L412.3,328.4L386.3,310.0" fill="none" stroke="#2a8fbd" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+  <polygon points="410.5,327.2 423.3,332.5 420.2,337.0" fill="#2a8fbd" opacity="0.9"/>
+  <path d="M962.7,474.7L918.3,493.7L874.0,506.3L829.7,525.3L785.3,538.0L741.0,553.8L696.7,566.5L658.7,574.7L627.0,582.3" fill="none" stroke="#b45309" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.55"/>
+  <path d="M962.7,474.7L918.3,493.7L874.0,506.3L829.7,525.3L785.3,538.0L741.0,553.8L696.7,566.5L658.7,574.7L627.0,582.3" fill="none" stroke="#ffffff" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+  <path d="M962.7,474.7L918.3,493.7L874.0,506.3L829.7,525.3L785.3,538.0L741.0,553.8L696.7,566.5L658.7,574.7L627.0,582.3" fill="none" stroke="#1769aa" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+  <polygon points="772.5,542.6 784.4,535.4 786.2,540.6" fill="#1769aa" opacity="0.9"/>
+  <text x="581.2" y="331.5" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="700" fill="#0f4c81" text-anchor="start" font-style="italic" paint-order="stroke" stroke="#ffffff" stroke-width="3.6" stroke-linejoin="round">青溪干流 M</text>
+  <text x="237.6" y="204.6" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#1f6fb2" text-anchor="middle" font-style="normal" paint-order="stroke" stroke="#ffffff" stroke-width="3.6" stroke-linejoin="round">T1 西沟河 · F1 渡口</text>
+  <text x="431.1" y="315.6" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#2a8fbd" text-anchor="start" font-style="normal" paint-order="stroke" stroke="#ffffff" stroke-width="3.6" stroke-linejoin="round">T2 东岔短支 · F2</text>
+  <text x="813.9" y="516.8" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#b45309" text-anchor="middle" font-style="normal" paint-order="stroke" stroke="#ffffff" stroke-width="3.6" stroke-linejoin="round">T3 东河 · 防洪行政边</text>
+  <circle cx="504.1" cy="242.9" r="5.4" fill="#8a5a2b" stroke="#fff" stroke-width="2" opacity="1.0"/>
+  <text x="504.1" y="230.9" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#3a2f23" text-anchor="middle" font-style="normal" paint-order="stroke" stroke="#ffffff" stroke-width="3.6" stroke-linejoin="round">北塬村</text>
+  <circle cx="216.6" cy="261.9" r="5.4" fill="#8a5a2b" stroke="#fff" stroke-width="2" opacity="1.0"/>
+  <text x="216.6" y="249.9" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#3a2f23" text-anchor="middle" font-style="normal" paint-order="stroke" stroke="#ffffff" stroke-width="3.6" stroke-linejoin="round">西坡村</text>
+  <circle cx="328.1" cy="477.2" r="5.4" fill="#8a5a2b" stroke="#fff" stroke-width="2" opacity="1.0"/>
+  <text x="328.1" y="465.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#3a2f23" text-anchor="middle" font-style="normal" paint-order="stroke" stroke="#ffffff" stroke-width="3.6" stroke-linejoin="round">南川村</text>
+  <circle cx="480.1" cy="277.1" r="3.2" fill="#6b5b47" stroke="#fff" stroke-width="1.8" opacity="1.0"/>
+  <text x="488.1" y="271.1" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="10.5" font-weight="400" fill="#4b5563" text-anchor="start" font-style="normal" paint-order="stroke" stroke="#ffffff" stroke-width="3.6" stroke-linejoin="round">北岔路口</text>
+  <circle cx="354.7" cy="325.2" r="3.2" fill="#6b5b47" stroke="#fff" stroke-width="1.8" opacity="1.0"/>
+  <text x="345.7" y="329.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="10.5" font-weight="400" fill="#4b5563" text-anchor="end" font-style="normal" paint-order="stroke" stroke="#ffffff" stroke-width="3.6" stroke-linejoin="round">谷口路口</text>
+  <circle cx="386.3" cy="436.7" r="3.2" fill="#6b5b47" stroke="#fff" stroke-width="1.8" opacity="1.0"/>
+  <text x="394.3" y="430.7" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="10.5" font-weight="400" fill="#4b5563" text-anchor="start" font-style="normal" paint-order="stroke" stroke="#ffffff" stroke-width="3.6" stroke-linejoin="round">南渡路口</text>
+  <circle cx="417.4" cy="382.8" r="3.8" fill="#fff" stroke="#7c3aed" stroke-width="1.8" opacity="1.0"/>
+  <circle cx="406.0" cy="399.3" r="3.8" fill="#fff" stroke="#7c3aed" stroke-width="1.8" opacity="1.0"/>
+  <circle cx="442.1" cy="336.0" r="3.8" fill="#fff" stroke="#7c3aed" stroke-width="1.8" opacity="1.0"/>
+  <circle cx="429.4" cy="352.4" r="3.8" fill="#fff" stroke="#7c3aed" stroke-width="1.8" opacity="1.0"/>
+  <polygon points="411.7,382.1 420.7,391.1 411.7,400.1 402.7,391.1" fill="#ffffff" stroke="#7c3aed" stroke-width="2.6"/>
+  <text x="411.7" y="394.6" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="10.5" font-weight="800" fill="#7c3aed" text-anchor="middle" font-style="normal">F1</text>
+  <text x="411.7" y="415.1" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="700" fill="#7c3aed" text-anchor="middle" font-style="normal" paint-order="stroke" stroke="#ffffff" stroke-width="3.6" stroke-linejoin="round">西沟渡口</text>
+  <polygon points="435.7,335.2 444.7,344.2 435.7,353.2 426.7,344.2" fill="#ffffff" stroke="#7c3aed" stroke-width="2.6"/>
+  <text x="435.7" y="347.7" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="10.5" font-weight="800" fill="#7c3aed" text-anchor="middle" font-style="normal">F2</text>
+  <text x="435.7" y="368.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="11.5" font-weight="700" fill="#7c3aed" text-anchor="middle" font-style="normal" paint-order="stroke" stroke="#ffffff" stroke-width="3.6" stroke-linejoin="round">东岔渡口</text>
+  <circle cx="386.3" cy="310.0" r="19.0" fill="#d92d20" opacity="0.16"/>
+  <circle cx="386.3" cy="310.0" r="14.0" fill="#ffffff" stroke="#d92d20" stroke-width="3.5" opacity="1.0"/>
+  <circle cx="386.3" cy="310.0" r="10.5" fill="#d92d20" opacity="1.0"/>
+  <text x="386.3" y="314.2" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11.5" font-weight="800" fill="#ffffff" text-anchor="middle" font-style="normal">C0</text>
+  <text x="386.3" y="344.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="800" fill="#d92d20" text-anchor="middle" font-style="normal" paint-order="stroke" stroke="#ffffff" stroke-width="3.6" stroke-linejoin="round">C0 · 东岔汇口</text>
+  <circle cx="538.3" cy="386.0" r="19.0" fill="#d92d20" opacity="0.16"/>
+  <circle cx="538.3" cy="386.0" r="14.0" fill="#ffffff" stroke="#d92d20" stroke-width="3.5" opacity="1.0"/>
+  <circle cx="538.3" cy="386.0" r="10.5" fill="#d92d20" opacity="1.0"/>
+  <text x="538.3" y="390.2" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11.5" font-weight="800" fill="#ffffff" text-anchor="middle" font-style="normal">C1</text>
+  <text x="538.3" y="420.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="800" fill="#d92d20" text-anchor="middle" font-style="normal" paint-order="stroke" stroke="#ffffff" stroke-width="3.6" stroke-linejoin="round">C1 · 西沟入青口</text>
+  <circle cx="627.0" cy="582.3" r="19.0" fill="#d92d20" opacity="0.16"/>
+  <circle cx="627.0" cy="582.3" r="14.0" fill="#ffffff" stroke="#d92d20" stroke-width="3.5" opacity="1.0"/>
+  <circle cx="627.0" cy="582.3" r="10.5" fill="#d92d20" opacity="1.0"/>
+  <text x="627.0" y="586.5" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11.5" font-weight="800" fill="#ffffff" text-anchor="middle" font-style="normal">C3</text>
+  <text x="627.0" y="616.3" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="800" fill="#d92d20" text-anchor="middle" font-style="normal" paint-order="stroke" stroke="#ffffff" stroke-width="3.6" stroke-linejoin="round">C3 · 东河入青口</text>
+  <rect x="40.0" y="742.0" width="486.0" height="150.0" rx="10" fill="#ffffff" stroke="#dce2e8" stroke-width="1" opacity="0.96"/>
+  <text x="56.0" y="764.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="700" fill="#1f2a37" text-anchor="start" font-style="normal">图例与读图</text>
+  <line x1="52.0" y1="782.0" x2="84.0" y2="782.0" stroke="#ffffff" stroke-width="7.6" stroke-linecap="round" opacity="1.0"/>
+  <line x1="52.0" y1="782.0" x2="84.0" y2="782.0" stroke="#0f4c81" stroke-width="5" stroke-linecap="round" opacity="1.0"/>
+  <text x="96.0" y="786.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#4b5563" text-anchor="start" font-style="normal">青溪干流 M（水流 北→南）</text>
+  <line x1="52.0" y1="802.5" x2="84.0" y2="802.5" stroke="#ffffff" stroke-width="6.6" stroke-linecap="round" opacity="1.0"/>
+  <line x1="52.0" y1="802.5" x2="84.0" y2="802.5" stroke="#1f6fb2" stroke-width="4" stroke-linecap="round" opacity="1.0"/>
+  <text x="96.0" y="806.5" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#4b5563" text-anchor="start" font-style="normal">T1 西沟河 / T2 东岔短支（渡口寻路）</text>
+  <line x1="52.0" y1="823.0" x2="84.0" y2="823.0" stroke="#b45309" stroke-width="11" stroke-linecap="round" opacity="0.5"/>
+  <line x1="52.0" y1="823.0" x2="84.0" y2="823.0" stroke="#1769aa" stroke-width="3.4" stroke-linecap="round" opacity="1.0"/>
+  <text x="96.0" y="827.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#4b5563" text-anchor="start" font-style="normal">T3 东河 = 东谷防洪区行政边（共享河段）</text>
+  <line x1="52.0" y1="843.5" x2="84.0" y2="843.5" stroke="#b45309" stroke-width="2.6" stroke-dasharray="8 5" stroke-linecap="round" opacity="1.0"/>
+  <text x="96.0" y="847.5" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#4b5563" text-anchor="start" font-style="normal">FCZ 防洪区行政脊（环界闭合）</text>
+  <line x1="52.0" y1="864.0" x2="84.0" y2="864.0" stroke="#7c3aed" stroke-width="2.4" stroke-dasharray="7 5" stroke-linecap="round" opacity="1.0"/>
+  <text x="96.0" y="868.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#4b5563" text-anchor="start" font-style="normal">F1/F2 渡线（虚线）与渡口</text>
+  <circle cx="66.0" cy="884.5" r="8.0" fill="#d92d20" stroke="#fff" stroke-width="2" opacity="1.0"/>
+  <text x="96.0" y="888.5" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="400" fill="#4b5563" text-anchor="start" font-style="normal">C0 / C1 / C3 交汇节点（本图重点）</text>
+  <path d="M982.0,126.0L973.0,154.0L982.0,148.0L991.0,154.0Z" fill="#1f2a37" stroke-linejoin="round" opacity="1.0"/>
+  <text x="982.0" y="118.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#1f2a37" text-anchor="middle" font-style="normal">N</text>
+  <rect x="790.0" y="848.0" width="160.7" height="34.0" rx="6" fill="rgba(255,255,255,0.85)" stroke="#dce2e8" stroke-width="1" opacity="1.0"/>
+  <line x1="804.0" y1="874.0" x2="930.7" y2="874.0" stroke="#334155" stroke-width="3" stroke-linecap="round" opacity="1.0"/>
+  <line x1="804.0" y1="868.0" x2="804.0" y2="878.0" stroke="#334155" stroke-width="2" stroke-linecap="round" opacity="1.0"/>
+  <line x1="930.7" y1="868.0" x2="930.7" y2="878.0" stroke="#334155" stroke-width="2" stroke-linecap="round" opacity="1.0"/>
+  <text x="867.3" y="865.0" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11.5" font-weight="400" fill="#334155" text-anchor="middle" font-style="normal">200 m</text>
+  <rect x="1064.0" y="96.0" width="352.0" height="258.0" rx="12" fill="#ffffff" stroke="#c4cdd8" stroke-width="1.2" opacity="1.0"/>
+  <rect x="1064.0" y="96.0" width="352.0" height="8.0" rx="4" fill="#d92d20" opacity="1.0"/>
+  <rect x="1080.0" y="114.0" width="40.0" height="25.0" rx="7" fill="#d92d20" opacity="1.0"/>
+  <text x="1100.0" y="132.5" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13.5" font-weight="800" fill="#ffffff" text-anchor="middle" font-style="normal">C0</text>
+  <text x="1130.0" y="133.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="700" fill="#1f2a37" text-anchor="start" font-style="normal">C0 · 东岔汇口</text>
+  <rect x="1260.0" y="116.0" width="140.0" height="23.0" rx="999" fill="#fdecec" stroke="#f0b4b4" stroke-width="1" opacity="1.0"/>
+  <text x="1330.0" y="132.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="11" font-weight="700" fill="#d92d20" text-anchor="middle" font-style="normal">近共线汇口 177.4°</text>
+  <line x1="1080.0" y1="148.0" x2="1400.0" y2="148.0" stroke="#e6ebf0" stroke-width="1" stroke-linecap="round" opacity="1.0"/>
+  <text x="1082.0" y="164.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="10.5" font-weight="400" fill="#7b8794" text-anchor="start" font-style="normal">原始绑定局部 E/N</text>
+  <text x="1082.0" y="180.0" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11.5" font-weight="600" fill="#1f2a37" text-anchor="start" font-style="normal">(520, 900)</text>
+  <text x="1082.0" y="191.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="10.5" font-weight="400" fill="#7b8794" text-anchor="start" font-style="normal">全坐标（原点 512000, 3412000）</text>
+  <text x="1082.0" y="207.0" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11.5" font-weight="600" fill="#1f2a37" text-anchor="start" font-style="normal">(512520, 3412900)</text>
+  <text x="1082.0" y="218.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="10.5" font-weight="400" fill="#7b8794" text-anchor="start" font-style="normal">GNSS 实测 E/N</text>
+  <text x="1082.0" y="234.0" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11.5" font-weight="600" fill="#1f2a37" text-anchor="start" font-style="normal">(521.6, 898.4)</text>
+  <text x="1082.0" y="245.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="10.5" font-weight="400" fill="#7b8794" text-anchor="start" font-style="normal">复算 ↔ 实测偏差</text>
+  <text x="1082.0" y="261.0" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11.5" font-weight="600" fill="#1f2a37" text-anchor="start" font-style="normal">2.26 m ≤ 3.0 m</text>
+  <text x="1082.0" y="272.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="10.5" font-weight="400" fill="#7b8794" text-anchor="start" font-style="normal">应力标注</text>
+  <text x="1082.0" y="288.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="600" fill="#1f2a37" text-anchor="start" font-style="normal">T1 上段与 T2 夹角 177.4°，偏离直线 2.6°</text>
+  <text x="1082.0" y="299.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="10.5" font-weight="400" fill="#7b8794" text-anchor="start" font-style="normal">回查绑定</text>
+  <text x="1082.0" y="315.0" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11.5" font-weight="600" fill="#1f2a37" text-anchor="start" font-style="normal">valley_three_tributaries.geojson#C0</text>
+  <rect x="1082.0" y="326.0" width="156.0" height="22.0" rx="999" fill="#e7f6ec" stroke="#a7d8b8" stroke-width="1" opacity="1.0"/>
+  <text x="1160.0" y="341.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="11" font-weight="700" fill="#15803d" text-anchor="middle" font-style="normal">独立复算验收通过</text>
+  <rect x="1064.0" y="368.0" width="352.0" height="258.0" rx="12" fill="#ffffff" stroke="#c4cdd8" stroke-width="1.2" opacity="1.0"/>
+  <rect x="1064.0" y="368.0" width="352.0" height="8.0" rx="4" fill="#d92d20" opacity="1.0"/>
+  <rect x="1080.0" y="386.0" width="40.0" height="25.0" rx="7" fill="#d92d20" opacity="1.0"/>
+  <text x="1100.0" y="404.5" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13.5" font-weight="800" fill="#ffffff" text-anchor="middle" font-style="normal">C1</text>
+  <text x="1130.0" y="405.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="700" fill="#1f2a37" text-anchor="start" font-style="normal">C1 · 西沟入青口</text>
+  <rect x="1260.0" y="388.0" width="140.0" height="23.0" rx="999" fill="#fdecec" stroke="#f0b4b4" stroke-width="1" opacity="1.0"/>
+  <text x="1330.0" y="404.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="11" font-weight="700" fill="#d92d20" text-anchor="middle" font-style="normal">有向次序锚点</text>
+  <line x1="1080.0" y1="420.0" x2="1400.0" y2="420.0" stroke="#e6ebf0" stroke-width="1" stroke-linecap="round" opacity="1.0"/>
+  <text x="1082.0" y="436.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="10.5" font-weight="400" fill="#7b8794" text-anchor="start" font-style="normal">原始绑定局部 E/N</text>
+  <text x="1082.0" y="452.0" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11.5" font-weight="600" fill="#1f2a37" text-anchor="start" font-style="normal">(760, 780)</text>
+  <text x="1082.0" y="463.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="10.5" font-weight="400" fill="#7b8794" text-anchor="start" font-style="normal">全坐标（原点 512000, 3412000）</text>
+  <text x="1082.0" y="479.0" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11.5" font-weight="600" fill="#1f2a37" text-anchor="start" font-style="normal">(512760, 3412780)</text>
+  <text x="1082.0" y="490.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="10.5" font-weight="400" fill="#7b8794" text-anchor="start" font-style="normal">GNSS 实测 E/N</text>
+  <text x="1082.0" y="506.0" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11.5" font-weight="600" fill="#1f2a37" text-anchor="start" font-style="normal">(758.8, 781.5)</text>
+  <text x="1082.0" y="517.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="10.5" font-weight="400" fill="#7b8794" text-anchor="start" font-style="normal">复算 ↔ 实测偏差</text>
+  <text x="1082.0" y="533.0" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11.5" font-weight="600" fill="#1f2a37" text-anchor="start" font-style="normal">1.92 m ≤ 3.0 m</text>
+  <text x="1082.0" y="544.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="10.5" font-weight="400" fill="#7b8794" text-anchor="start" font-style="normal">应力标注</text>
+  <text x="1082.0" y="560.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="600" fill="#1f2a37" text-anchor="start" font-style="normal">C0→C1→C3 有向汇流次序的中间锚点</text>
+  <text x="1082.0" y="571.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="10.5" font-weight="400" fill="#7b8794" text-anchor="start" font-style="normal">回查绑定</text>
+  <text x="1082.0" y="587.0" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11.5" font-weight="600" fill="#1f2a37" text-anchor="start" font-style="normal">valley_three_tributaries.geojson#C1</text>
+  <rect x="1082.0" y="598.0" width="156.0" height="22.0" rx="999" fill="#e7f6ec" stroke="#a7d8b8" stroke-width="1" opacity="1.0"/>
+  <text x="1160.0" y="613.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="11" font-weight="700" fill="#15803d" text-anchor="middle" font-style="normal">独立复算验收通过</text>
+  <rect x="1064.0" y="640.0" width="352.0" height="258.0" rx="12" fill="#ffffff" stroke="#c4cdd8" stroke-width="1.2" opacity="1.0"/>
+  <rect x="1064.0" y="640.0" width="352.0" height="8.0" rx="4" fill="#d92d20" opacity="1.0"/>
+  <rect x="1080.0" y="658.0" width="40.0" height="25.0" rx="7" fill="#d92d20" opacity="1.0"/>
+  <text x="1100.0" y="676.5" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13.5" font-weight="800" fill="#ffffff" text-anchor="middle" font-style="normal">C3</text>
+  <text x="1130.0" y="677.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="700" fill="#1f2a37" text-anchor="start" font-style="normal">C3 · 东河入青口</text>
+  <rect x="1260.0" y="660.0" width="140.0" height="23.0" rx="999" fill="#fdecec" stroke="#f0b4b4" stroke-width="1" opacity="1.0"/>
+  <text x="1330.0" y="676.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="11" font-weight="700" fill="#d92d20" text-anchor="middle" font-style="normal">最小弯折 0.54°</text>
+  <line x1="1080.0" y1="692.0" x2="1400.0" y2="692.0" stroke="#e6ebf0" stroke-width="1" stroke-linecap="round" opacity="1.0"/>
+  <text x="1082.0" y="708.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="10.5" font-weight="400" fill="#7b8794" text-anchor="start" font-style="normal">原始绑定局部 E/N</text>
+  <text x="1082.0" y="724.0" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11.5" font-weight="600" fill="#1f2a37" text-anchor="start" font-style="normal">(900, 470)</text>
+  <text x="1082.0" y="735.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="10.5" font-weight="400" fill="#7b8794" text-anchor="start" font-style="normal">全坐标（原点 512000, 3412000）</text>
+  <text x="1082.0" y="751.0" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11.5" font-weight="600" fill="#1f2a37" text-anchor="start" font-style="normal">(512900, 3412470)</text>
+  <text x="1082.0" y="762.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="10.5" font-weight="400" fill="#7b8794" text-anchor="start" font-style="normal">GNSS 实测 E/N</text>
+  <text x="1082.0" y="778.0" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11.5" font-weight="600" fill="#1f2a37" text-anchor="start" font-style="normal">(901.3, 469.2)</text>
+  <text x="1082.0" y="789.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="10.5" font-weight="400" fill="#7b8794" text-anchor="start" font-style="normal">复算 ↔ 实测偏差</text>
+  <text x="1082.0" y="805.0" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11.5" font-weight="600" fill="#1f2a37" text-anchor="start" font-style="normal">1.53 m ≤ 3.0 m</text>
+  <text x="1082.0" y="816.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="10.5" font-weight="400" fill="#7b8794" text-anchor="start" font-style="normal">应力标注</text>
+  <text x="1082.0" y="832.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="600" fill="#1f2a37" text-anchor="start" font-style="normal">干流弯折 0.54°，23 个内部顶点中排名第 1（最小）</text>
+  <text x="1082.0" y="843.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="10.5" font-weight="400" fill="#7b8794" text-anchor="start" font-style="normal">回查绑定</text>
+  <text x="1082.0" y="859.0" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11.5" font-weight="600" fill="#1f2a37" text-anchor="start" font-style="normal">valley_three_tributaries.geojson#C3</text>
+  <rect x="1082.0" y="870.0" width="156.0" height="22.0" rx="999" fill="#e7f6ec" stroke="#a7d8b8" stroke-width="1" opacity="1.0"/>
+  <text x="1160.0" y="885.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="11" font-weight="700" fill="#15803d" text-anchor="middle" font-style="normal">独立复算验收通过</text>
+  <rect x="24.0" y="904.0" width="1392.0" height="80.0" rx="12" fill="#ffffff" stroke="#c4cdd8" stroke-width="1" opacity="1.0"/>
+  <text x="44.0" y="934.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="800" fill="#14537a" text-anchor="start" font-style="normal">操作步骤</text>
+  <circle cx="180.0" cy="930.0" r="12.5" fill="#14537a" opacity="1.0"/>
+  <text x="180.0" y="935.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="800" fill="#ffffff" text-anchor="middle" font-style="normal">1</text>
+  <text x="202.0" y="934.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="700" fill="#1f2a37" text-anchor="start" font-style="normal">启动画布</text>
+  <text x="202.0" y="956.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="11" font-weight="400" fill="#4b5563" text-anchor="start" font-style="normal">./start.sh 一键启动</text>
+  <text x="202.0" y="974.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="11" font-weight="400" fill="#4b5563" text-anchor="start" font-style="normal">或 python3 -m http.server 8000</text>
+  <circle cx="510.0" cy="930.0" r="12.5" fill="#14537a" opacity="1.0"/>
+  <text x="510.0" y="935.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="800" fill="#ffffff" text-anchor="middle" font-style="normal">2</text>
+  <text x="532.0" y="934.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="700" fill="#1f2a37" text-anchor="start" font-style="normal">打开样例</text>
+  <text x="532.0" y="956.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="11" font-weight="400" fill="#4b5563" text-anchor="start" font-style="normal">浏览器访问 localhost:8000/index.html</text>
+  <text x="532.0" y="974.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="11" font-weight="400" fill="#4b5563" text-anchor="start" font-style="normal">自动载入三条支流山谷图</text>
+  <circle cx="840.0" cy="930.0" r="12.5" fill="#14537a" opacity="1.0"/>
+  <text x="840.0" y="935.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="800" fill="#ffffff" text-anchor="middle" font-style="normal">3</text>
+  <text x="862.0" y="934.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="700" fill="#1f2a37" text-anchor="start" font-style="normal">核对节点</text>
+  <text x="862.0" y="956.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="11" font-weight="400" fill="#4b5563" text-anchor="start" font-style="normal">锁点 ε=80：查看 C0/C1/C3</text>
+  <text x="862.0" y="974.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="11" font-weight="400" fill="#4b5563" text-anchor="start" font-style="normal">红标与右栏 8 项验收</text>
+  <circle cx="1170.0" cy="930.0" r="12.5" fill="#14537a" opacity="1.0"/>
+  <text x="1170.0" y="935.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="800" fill="#ffffff" text-anchor="middle" font-style="normal">4</text>
+  <text x="1192.0" y="934.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="700" fill="#1f2a37" text-anchor="start" font-style="normal">动手对照</text>
+  <text x="1192.0" y="956.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="11" font-weight="400" fill="#4b5563" text-anchor="start" font-style="normal">拖 C0/C1/C3 保留点</text>
+  <text x="1192.0" y="974.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="11" font-weight="400" fill="#4b5563" text-anchor="start" font-style="normal">切误差最小化看删支脱接</text>
+</svg>
