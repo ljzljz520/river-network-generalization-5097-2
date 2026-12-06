@@ -1,0 +1,1906 @@
+{
+  "format": "cartographic-raft-atlas",
+  "schemaVersion": "1.0.0",
+  "atlasId": "river-valley-raft-dock-atlas",
+  "title": "河谷漂流的停靠图册",
+  "docVersion": 1,
+  "artifactRole": "live-document",
+  "createdAt": "2026-12-06T22:06:30.078Z",
+  "updatedAt": "2026-12-06T22:06:30.078Z",
+  "baseInput": {
+    "file": "data/valley_three_tributaries.geojson",
+    "sampleId": "valley-three-tributaries-v1",
+    "version": "1.1.0",
+    "title": "三条支流的山谷图（第一份可操作样例）",
+    "crsName": "VALLEY-LOCAL-3M",
+    "originE": 512000,
+    "originN": 3412000,
+    "unit": "m",
+    "coordinateBasis": "图册全部坐标沿用仓库 GeoJSON 的 VALLEY-LOCAL-3M 局部米坐标；全坐标 = (512000+E, 3412000+N)",
+    "extent": {
+      "minE": 0,
+      "maxE": 1500,
+      "minN": 0,
+      "maxN": 1200
+    }
+  },
+  "invariant": {
+    "id": "tributary-hidden-on-map-only",
+    "text": "支流仅在图上隐去（渲染/化简层隐藏），矢量来路与停靠可达性不变"
+  },
+  "waterLevels": [
+    {
+      "id": "low",
+      "name": "枯水位",
+      "levelM": -1.2,
+      "note": "水位下降，短支浅滩与低栈桥可能无法上岸"
+    },
+    {
+      "id": "normal",
+      "name": "常水位",
+      "levelM": 0,
+      "note": "设计基准水位，全部停靠站按标定条件使用"
+    },
+    {
+      "id": "high",
+      "name": "涨水位",
+      "levelM": 1.1,
+      "note": "水位上涨，低岸跳板与临岸步道可能被淹"
+    }
+  ],
+  "editorState": {
+    "direction": "downstream",
+    "waterLevelId": "normal",
+    "waterLevelM": 0,
+    "hideTributariesOnPaper": false,
+    "sheetCount": 4,
+    "generalization": {
+      "method": "locked",
+      "eps": 80
+    },
+    "activeView": "fold"
+  },
+  "network": {
+    "reaches": [
+      {
+        "id": "R_T1U",
+        "featureId": "T1",
+        "featureName": "西沟河（西支）",
+        "kind": "tributary",
+        "from": "SRC_H1",
+        "to": "C0",
+        "flow": 1,
+        "coords": [
+          [
+            120,
+            1120
+          ],
+          [
+            230,
+            1075
+          ],
+          [
+            330,
+            1025
+          ],
+          [
+            430,
+            970
+          ],
+          [
+            520,
+            900
+          ]
+        ],
+        "lengthM": 458.8
+      },
+      {
+        "id": "R_T2",
+        "featureId": "T2",
+        "featureName": "东岔短支",
+        "kind": "tributary-short",
+        "from": "SRC_H2",
+        "to": "C0",
+        "flow": 1,
+        "coords": [
+          [
+            628,
+            824
+          ],
+          [
+            598,
+            846
+          ],
+          [
+            561,
+            871
+          ],
+          [
+            520,
+            900
+          ]
+        ],
+        "lengthM": 132.08
+      },
+      {
+        "id": "R_T1D",
+        "featureId": "T1",
+        "featureName": "西沟河（西支）",
+        "kind": "tributary",
+        "from": "C0",
+        "to": "C1",
+        "flow": 1,
+        "coords": [
+          [
+            520,
+            900
+          ],
+          [
+            505,
+            855
+          ],
+          [
+            520,
+            800
+          ],
+          [
+            560,
+            772
+          ],
+          [
+            620,
+            752
+          ],
+          [
+            690,
+            752
+          ],
+          [
+            760,
+            780
+          ]
+        ],
+        "lengthM": 361.91
+      },
+      {
+        "id": "R_MU",
+        "featureId": "M",
+        "featureName": "青溪干流",
+        "kind": "main-stem",
+        "from": "SRC_M",
+        "to": "C1",
+        "flow": 1,
+        "coords": [
+          [
+            985,
+            1185
+          ],
+          [
+            958,
+            1128
+          ],
+          [
+            928,
+            1072
+          ],
+          [
+            902,
+            1018
+          ],
+          [
+            878,
+            962
+          ],
+          [
+            848,
+            912
+          ],
+          [
+            812,
+            862
+          ],
+          [
+            788,
+            818
+          ],
+          [
+            760,
+            780
+          ]
+        ],
+        "lengthM": 464.7
+      },
+      {
+        "id": "R_MM",
+        "featureId": "M",
+        "featureName": "青溪干流",
+        "kind": "main-stem",
+        "from": "C1",
+        "to": "C3",
+        "flow": 1,
+        "coords": [
+          [
+            760,
+            780
+          ],
+          [
+            774,
+            732
+          ],
+          [
+            792,
+            688
+          ],
+          [
+            817,
+            648
+          ],
+          [
+            847,
+            608
+          ],
+          [
+            874,
+            562
+          ],
+          [
+            888,
+            518
+          ],
+          [
+            900,
+            470
+          ]
+        ],
+        "lengthM": 343.7
+      },
+      {
+        "id": "R_T3",
+        "featureId": "T3",
+        "featureName": "东河（防洪区行政边）",
+        "kind": "tributary",
+        "from": "SRC_H3",
+        "to": "C3",
+        "flow": 1,
+        "coords": [
+          [
+            1430,
+            640
+          ],
+          [
+            1360,
+            610
+          ],
+          [
+            1290,
+            590
+          ],
+          [
+            1220,
+            560
+          ],
+          [
+            1150,
+            540
+          ],
+          [
+            1080,
+            515
+          ],
+          [
+            1010,
+            495
+          ],
+          [
+            950,
+            482
+          ],
+          [
+            900,
+            470
+          ]
+        ],
+        "lengthM": 557.86
+      },
+      {
+        "id": "R_MD",
+        "featureId": "M",
+        "featureName": "青溪干流",
+        "kind": "main-stem",
+        "from": "C3",
+        "to": "OUT_M",
+        "flow": 1,
+        "coords": [
+          [
+            900,
+            470
+          ],
+          [
+            913,
+            420
+          ],
+          [
+            930,
+            372
+          ],
+          [
+            940,
+            322
+          ],
+          [
+            952,
+            272
+          ],
+          [
+            960,
+            222
+          ],
+          [
+            972,
+            172
+          ],
+          [
+            980,
+            122
+          ],
+          [
+            990,
+            72
+          ],
+          [
+            996,
+            20
+          ]
+        ],
+        "lengthM": 461.02
+      }
+    ],
+    "nodePos": {
+      "SRC_H1": [
+        120,
+        1120
+      ],
+      "C0": [
+        520,
+        900
+      ],
+      "SRC_H2": [
+        628,
+        824
+      ],
+      "C1": [
+        760,
+        780
+      ],
+      "SRC_M": [
+        985,
+        1185
+      ],
+      "C3": [
+        900,
+        470
+      ],
+      "SRC_H3": [
+        1430,
+        640
+      ],
+      "OUT_M": [
+        996,
+        20
+      ]
+    }
+  },
+  "stations": [
+    {
+      "id": "ST-XG",
+      "name": "西沟源起漂栈",
+      "kind": "dock",
+      "tags": [
+        "canonical"
+      ],
+      "isFinalArrival": false,
+      "sourceRef": {
+        "feature": "T1",
+        "vertex": 1
+      },
+      "sourceFile": "data/valley_three_tributaries.geojson",
+      "anchor": [
+        230,
+        1075
+      ],
+      "pos": [
+        230,
+        1075
+      ],
+      "atJunction": null,
+      "reachId": "R_T1U",
+      "chainageM": 118.85,
+      "chainageToReachEndM": 339.95,
+      "chainageToJunctionM": 339.95,
+      "corridorChain": 118.85,
+      "distanceToRiverM": 0,
+      "pier": {
+        "id": "PIER-ST-XG",
+        "lengthM": 20,
+        "coords": [
+          [
+            237.57,
+            1093.51
+          ],
+          [
+            230,
+            1075
+          ]
+        ],
+        "shore": [
+          237.57,
+          1093.51
+        ],
+        "head": [
+          230,
+          1075
+        ],
+        "bank": "左岸"
+      },
+      "water": {
+        "depthDatumM": 2.2,
+        "minDepthM": 0.5,
+        "minLevelM": -1.5,
+        "maxLevelM": 1.5
+      },
+      "shoreNode": null,
+      "note": "T1 西沟河上游起点停靠站，坐标取自 T1 第 2 个顶点 [230,1075]",
+      "addedBy": "canonical",
+      "guidance": {
+        "downstream": {
+          "scope": "downstream",
+          "scopeText": "下行（上游→下游·顺流）",
+          "text": "【下行·顺流】抵 西沟源起漂栈（西沟河（西支）（T1 / R_T1U），局部 E 230 / N 1075）走 左岸 20 m 栈桥靠岸；顺流前方按折页次序接续。"
+        },
+        "upstream": {
+          "scope": "upstream",
+          "scopeText": "上行（下游→上游·逆流）",
+          "text": "【上行·逆流】自下游方向沿 西沟河（西支）（T1 / R_T1U） 逆流抵达 西沟源起漂栈，在 左岸 20 m 栈桥靠泊；距上游汇口方向约 339.95 m。"
+        }
+      }
+    },
+    {
+      "id": "ST-C0",
+      "name": "东岔汇口停靠站",
+      "kind": "junction-stop",
+      "tags": [
+        "canonical"
+      ],
+      "isFinalArrival": false,
+      "sourceRef": {
+        "feature": "C0"
+      },
+      "sourceFile": "data/valley_three_tributaries.geojson",
+      "anchor": [
+        520,
+        900
+      ],
+      "pos": [
+        520,
+        900
+      ],
+      "atJunction": "C0",
+      "reachId": "R_T1D",
+      "chainageM": 0,
+      "chainageToReachEndM": 361.91,
+      "chainageToJunctionM": 0,
+      "corridorChain": 458.8,
+      "distanceToRiverM": 0,
+      "pier": {
+        "id": "PIER-ST-C0",
+        "lengthM": 24,
+        "coords": [
+          [
+            497.23,
+            907.59
+          ],
+          [
+            520,
+            900
+          ]
+        ],
+        "shore": [
+          497.23,
+          907.59
+        ],
+        "head": [
+          520,
+          900
+        ],
+        "bank": "右岸"
+      },
+      "water": {
+        "depthDatumM": 2,
+        "minDepthM": 0.6,
+        "minLevelM": -1.5,
+        "maxLevelM": 1.5
+      },
+      "shoreNode": null,
+      "note": "C0 东岔汇口：T1 上下段与 T2 短支的公共交汇停靠点",
+      "addedBy": "canonical",
+      "guidance": {
+        "downstream": {
+          "scope": "downstream",
+          "scopeText": "下行（上游→下游·顺流）",
+          "text": "【下行·顺流】抵 东岔汇口停靠站（西沟河（西支）（T1 / R_T1D），局部 E 520 / N 900）走 右岸 24 m 栈桥靠岸；顺流前方按折页次序接续。"
+        },
+        "upstream": {
+          "scope": "upstream",
+          "scopeText": "上行（下游→上游·逆流）",
+          "text": "【上行·逆流】自下游方向沿 西沟河（西支）（T1 / R_T1D） 逆流抵达 东岔汇口停靠站，在 右岸 24 m 栈桥靠泊；距上游汇口方向约 0 m。"
+        }
+      }
+    },
+    {
+      "id": "ST-DC",
+      "name": "东岔短支停靠站",
+      "kind": "dock",
+      "tags": [
+        "canonical"
+      ],
+      "isFinalArrival": false,
+      "sourceRef": {
+        "feature": "T2",
+        "vertex": 1
+      },
+      "sourceFile": "data/valley_three_tributaries.geojson",
+      "anchor": [
+        598,
+        846
+      ],
+      "pos": [
+        598,
+        846
+      ],
+      "atJunction": null,
+      "reachId": "R_T2",
+      "chainageM": 37.2,
+      "chainageToReachEndM": 94.88,
+      "chainageToJunctionM": 94.88,
+      "corridorChain": 458.8,
+      "distanceToRiverM": 0,
+      "pier": {
+        "id": "PIER-ST-DC",
+        "lengthM": 18,
+        "coords": [
+          [
+            587.36,
+            831.48
+          ],
+          [
+            598,
+            846
+          ]
+        ],
+        "shore": [
+          587.36,
+          831.48
+        ],
+        "head": [
+          598,
+          846
+        ],
+        "bank": "左岸"
+      },
+      "water": {
+        "depthDatumM": 1.5,
+        "minDepthM": 0.9,
+        "minLevelM": -0.8,
+        "maxLevelM": 1.6,
+        "depthResponse": 0.9
+      },
+      "shoreNode": "L_F2A",
+      "note": "位于小比例尺朴素化简中会被整段剔除的 T2 东岔短支（F2 东岔渡口处 [598,846]）；枯水位不可上岸",
+      "addedBy": "canonical",
+      "guidance": {
+        "downstream": {
+          "scope": "downstream",
+          "scopeText": "下行（上游→下游·顺流）",
+          "text": "【下行·顺流】抵 东岔短支停靠站（东岔短支（T2 / R_T2），局部 E 598 / N 846）走 左岸 18 m 栈桥靠岸；顺流前方按折页次序接续。"
+        },
+        "upstream": {
+          "scope": "upstream",
+          "scopeText": "上行（下游→上游·逆流）",
+          "text": "【上行·逆流】自下游方向沿 东岔短支（T2 / R_T2） 逆流抵达 东岔短支停靠站，在 左岸 18 m 栈桥靠泊；距上游汇口方向约 94.88 m。"
+        }
+      }
+    },
+    {
+      "id": "ST-F1",
+      "name": "西沟渡口停靠站",
+      "kind": "ferry-dock",
+      "tags": [
+        "canonical"
+      ],
+      "isFinalArrival": false,
+      "sourceRef": {
+        "feature": "T1",
+        "vertex": 7
+      },
+      "sourceFile": "data/valley_three_tributaries.geojson",
+      "anchor": [
+        560,
+        772
+      ],
+      "pos": [
+        560,
+        772
+      ],
+      "atJunction": null,
+      "reachId": "R_T1D",
+      "chainageM": 153.27,
+      "chainageToReachEndM": 208.64,
+      "chainageToJunctionM": 208.64,
+      "corridorChain": 612.07,
+      "distanceToRiverM": 0,
+      "pier": {
+        "id": "PIER-ST-F1",
+        "lengthM": 22,
+        "coords": [
+          [
+            572.62,
+            790.02
+          ],
+          [
+            560,
+            772
+          ]
+        ],
+        "shore": [
+          572.62,
+          790.02
+        ],
+        "head": [
+          560,
+          772
+        ],
+        "bank": "左岸"
+      },
+      "water": {
+        "depthDatumM": 2.1,
+        "minDepthM": 0.6,
+        "minLevelM": -1.5,
+        "maxLevelM": 1.5
+      },
+      "shoreNode": "L_F1A",
+      "note": "F1 西沟渡口（T1 第 7 顶点 [560,772]），接 L_F1A 西沟渡口北岸码头",
+      "addedBy": "canonical",
+      "guidance": {
+        "downstream": {
+          "scope": "downstream",
+          "scopeText": "下行（上游→下游·顺流）",
+          "text": "【下行·顺流】抵 西沟渡口停靠站（西沟河（西支）（T1 / R_T1D），局部 E 560 / N 772）走 左岸 22 m 栈桥靠岸；顺流前方按折页次序接续。"
+        },
+        "upstream": {
+          "scope": "upstream",
+          "scopeText": "上行（下游→上游·逆流）",
+          "text": "【上行·逆流】自下游方向沿 西沟河（西支）（T1 / R_T1D） 逆流抵达 西沟渡口停靠站，在 左岸 22 m 栈桥靠泊；距上游汇口方向约 208.64 m。"
+        }
+      }
+    },
+    {
+      "id": "ST-C1",
+      "name": "西沟入青口停靠站",
+      "kind": "junction-stop",
+      "tags": [
+        "canonical"
+      ],
+      "isFinalArrival": false,
+      "sourceRef": {
+        "feature": "C1"
+      },
+      "sourceFile": "data/valley_three_tributaries.geojson",
+      "anchor": [
+        760,
+        780
+      ],
+      "pos": [
+        760,
+        780
+      ],
+      "atJunction": "C1",
+      "reachId": "R_MM",
+      "chainageM": 0,
+      "chainageToReachEndM": 343.7,
+      "chainageToJunctionM": 0,
+      "corridorChain": 820.71,
+      "distanceToRiverM": 0,
+      "pier": {
+        "id": "PIER-ST-C1",
+        "lengthM": 26,
+        "coords": [
+          [
+            784.96,
+            787.28
+          ],
+          [
+            760,
+            780
+          ]
+        ],
+        "shore": [
+          784.96,
+          787.28
+        ],
+        "head": [
+          760,
+          780
+        ],
+        "bank": "左岸"
+      },
+      "water": {
+        "depthDatumM": 2.4,
+        "minDepthM": 0.7,
+        "minLevelM": -1.5,
+        "maxLevelM": 1.5
+      },
+      "shoreNode": null,
+      "note": "C1 西沟入青口：T1 汇入青溪干流的有向次序锚点",
+      "addedBy": "canonical",
+      "guidance": {
+        "downstream": {
+          "scope": "downstream",
+          "scopeText": "下行（上游→下游·顺流）",
+          "text": "【下行·顺流】抵 西沟入青口停靠站（青溪干流（M / R_MM），局部 E 760 / N 780）走 左岸 26 m 栈桥靠岸；顺流前方按折页次序接续。"
+        },
+        "upstream": {
+          "scope": "upstream",
+          "scopeText": "上行（下游→上游·逆流）",
+          "text": "【上行·逆流】自下游方向沿 青溪干流（M / R_MM） 逆流抵达 西沟入青口停靠站，在 左岸 26 m 栈桥靠泊；距上游汇口方向约 0 m。"
+        }
+      }
+    },
+    {
+      "id": "ST-BY",
+      "name": "北塬村停靠站",
+      "kind": "dock",
+      "tags": [
+        "canonical"
+      ],
+      "isFinalArrival": false,
+      "sourceRef": {
+        "feature": "VN"
+      },
+      "sourceFile": "data/valley_three_tributaries.geojson",
+      "anchor": [
+        706,
+        1006
+      ],
+      "pos": [
+        851.88,
+        918.47
+      ],
+      "atJunction": null,
+      "reachId": "R_MU",
+      "chainageM": 298.22,
+      "chainageToReachEndM": 166.48,
+      "chainageToJunctionM": 166.48,
+      "corridorChain": 820.71,
+      "distanceToRiverM": 170.13,
+      "pier": {
+        "id": "PIER-ST-BY",
+        "lengthM": 22,
+        "coords": [
+          [
+            833.02,
+            929.79
+          ],
+          [
+            851.88,
+            918.47
+          ]
+        ],
+        "shore": [
+          833.02,
+          929.79
+        ],
+        "head": [
+          851.88,
+          918.47
+        ],
+        "bank": "右岸"
+      },
+      "water": {
+        "depthDatumM": 1.8,
+        "minDepthM": 0.6,
+        "minLevelM": -1.5,
+        "maxLevelM": 0.6
+      },
+      "shoreNode": "JN",
+      "note": "以居民点 VN 北塬村 [706,1006] 为输入锚点，投影到最近的 M 上游河段；涨水位时低岸跳板被淹",
+      "addedBy": "canonical",
+      "guidance": {
+        "downstream": {
+          "scope": "downstream",
+          "scopeText": "下行（上游→下游·顺流）",
+          "text": "【下行·顺流】抵 北塬村停靠站（青溪干流（M / R_MU），局部 E 852 / N 918）走 右岸 22 m 栈桥靠岸；顺流前方按折页次序接续。"
+        },
+        "upstream": {
+          "scope": "upstream",
+          "scopeText": "上行（下游→上游·逆流）",
+          "text": "【上行·逆流】自下游方向沿 青溪干流（M / R_MU） 逆流抵达 北塬村停靠站，在 右岸 22 m 栈桥靠泊；距上游汇口方向约 166.48 m。"
+        }
+      }
+    },
+    {
+      "id": "ST-QM",
+      "name": "青石滩停靠站",
+      "kind": "dock",
+      "tags": [
+        "canonical"
+      ],
+      "isFinalArrival": false,
+      "sourceRef": {
+        "feature": "M",
+        "vertex": 12
+      },
+      "sourceFile": "data/valley_three_tributaries.geojson",
+      "anchor": [
+        847,
+        608
+      ],
+      "pos": [
+        847,
+        608
+      ],
+      "atJunction": null,
+      "reachId": "R_MM",
+      "chainageM": 194.71,
+      "chainageToReachEndM": 148.99,
+      "chainageToJunctionM": 148.99,
+      "corridorChain": 1015.42,
+      "distanceToRiverM": 0,
+      "pier": {
+        "id": "PIER-ST-QM",
+        "lengthM": 20,
+        "coords": [
+          [
+            863,
+            620
+          ],
+          [
+            847,
+            608
+          ]
+        ],
+        "shore": [
+          863,
+          620
+        ],
+        "head": [
+          847,
+          608
+        ],
+        "bank": "左岸"
+      },
+      "water": {
+        "depthDatumM": 2.3,
+        "minDepthM": 0.6,
+        "minLevelM": -1.5,
+        "maxLevelM": 1.5
+      },
+      "shoreNode": null,
+      "note": "青溪干流中段 M 第 12 顶点 [847,608]",
+      "addedBy": "canonical",
+      "guidance": {
+        "downstream": {
+          "scope": "downstream",
+          "scopeText": "下行（上游→下游·顺流）",
+          "text": "【下行·顺流】抵 青石滩停靠站（青溪干流（M / R_MM），局部 E 847 / N 608）走 左岸 20 m 栈桥靠岸；顺流前方按折页次序接续。"
+        },
+        "upstream": {
+          "scope": "upstream",
+          "scopeText": "上行（下游→上游·逆流）",
+          "text": "【上行·逆流】自下游方向沿 青溪干流（M / R_MM） 逆流抵达 青石滩停靠站，在 左岸 20 m 栈桥靠泊；距上游汇口方向约 148.99 m。"
+        }
+      }
+    },
+    {
+      "id": "ST-T3",
+      "name": "东河停靠站",
+      "kind": "dock",
+      "tags": [
+        "canonical"
+      ],
+      "isFinalArrival": false,
+      "sourceRef": {
+        "feature": "T3",
+        "vertex": 5
+      },
+      "sourceFile": "data/valley_three_tributaries.geojson",
+      "anchor": [
+        1080,
+        515
+      ],
+      "pos": [
+        1080,
+        515
+      ],
+      "atJunction": null,
+      "reachId": "R_T3",
+      "chainageM": 372.25,
+      "chainageToReachEndM": 185.61,
+      "chainageToJunctionM": 185.61,
+      "corridorChain": 1164.41,
+      "distanceToRiverM": 0,
+      "pier": {
+        "id": "PIER-ST-T3",
+        "lengthM": 20,
+        "coords": [
+          [
+            1086.73,
+            496.17
+          ],
+          [
+            1080,
+            515
+          ]
+        ],
+        "shore": [
+          1086.73,
+          496.17
+        ],
+        "head": [
+          1080,
+          515
+        ],
+        "bank": "左岸"
+      },
+      "water": {
+        "depthDatumM": 1.9,
+        "minDepthM": 0.7,
+        "minLevelM": -1.5,
+        "maxLevelM": 1.5
+      },
+      "shoreNode": null,
+      "note": "T3 东河第 5 顶点 [1080,515]（防洪区行政边共享河段）",
+      "addedBy": "canonical",
+      "guidance": {
+        "downstream": {
+          "scope": "downstream",
+          "scopeText": "下行（上游→下游·顺流）",
+          "text": "【下行·顺流】抵 东河停靠站（东河（防洪区行政边）（T3 / R_T3），局部 E 1080 / N 515）走 左岸 20 m 栈桥靠岸；顺流前方按折页次序接续。"
+        },
+        "upstream": {
+          "scope": "upstream",
+          "scopeText": "上行（下游→上游·逆流）",
+          "text": "【上行·逆流】自下游方向沿 东河（防洪区行政边）（T3 / R_T3） 逆流抵达 东河停靠站，在 左岸 20 m 栈桥靠泊；距上游汇口方向约 185.61 m。"
+        }
+      }
+    },
+    {
+      "id": "ST-C3",
+      "name": "东河入青口停靠站",
+      "kind": "junction-stop",
+      "tags": [
+        "canonical"
+      ],
+      "isFinalArrival": false,
+      "sourceRef": {
+        "feature": "C3"
+      },
+      "sourceFile": "data/valley_three_tributaries.geojson",
+      "anchor": [
+        900,
+        470
+      ],
+      "pos": [
+        900,
+        470
+      ],
+      "atJunction": "C3",
+      "reachId": "R_MD",
+      "chainageM": 0,
+      "chainageToReachEndM": 461.02,
+      "chainageToJunctionM": 0,
+      "corridorChain": 1164.41,
+      "distanceToRiverM": 0,
+      "pier": {
+        "id": "PIER-ST-C3",
+        "lengthM": 26,
+        "coords": [
+          [
+            874.84,
+            463.46
+          ],
+          [
+            900,
+            470
+          ]
+        ],
+        "shore": [
+          874.84,
+          463.46
+        ],
+        "head": [
+          900,
+          470
+        ],
+        "bank": "右岸"
+      },
+      "water": {
+        "depthDatumM": 2.5,
+        "minDepthM": 0.7,
+        "minLevelM": -1.5,
+        "maxLevelM": 1.5
+      },
+      "shoreNode": null,
+      "note": "C3 东河入青口：干流最小弯折处（0.54°）兼 FCZ 环闭合端点",
+      "addedBy": "canonical",
+      "guidance": {
+        "downstream": {
+          "scope": "downstream",
+          "scopeText": "下行（上游→下游·顺流）",
+          "text": "【下行·顺流】抵 东河入青口停靠站（青溪干流（M / R_MD），局部 E 900 / N 470）走 右岸 26 m 栈桥靠岸；顺流前方按折页次序接续。"
+        },
+        "upstream": {
+          "scope": "upstream",
+          "scopeText": "上行（下游→上游·逆流）",
+          "text": "【上行·逆流】自下游方向沿 青溪干流（M / R_MD） 逆流抵达 东河入青口停靠站，在 右岸 26 m 栈桥靠泊；距上游汇口方向约 0 m。"
+        }
+      }
+    },
+    {
+      "id": "PIER-ARR",
+      "name": "游客抵达栈桥",
+      "kind": "arrival-pier",
+      "tags": [
+        "final-arrival",
+        "canonical"
+      ],
+      "isFinalArrival": true,
+      "sourceRef": {
+        "feature": "M",
+        "vertex": 21
+      },
+      "sourceFile": "data/valley_three_tributaries.geojson",
+      "anchor": [
+        972,
+        172
+      ],
+      "pos": [
+        972,
+        172
+      ],
+      "atJunction": null,
+      "reachId": "R_MD",
+      "chainageM": 307.05,
+      "chainageToReachEndM": 153.97,
+      "chainageToJunctionM": 153.97,
+      "corridorChain": 1471.46,
+      "distanceToRiverM": 0,
+      "pier": {
+        "id": "PIER-PIER-ARR",
+        "lengthM": 34,
+        "coords": [
+          [
+            1005.06,
+            179.93
+          ],
+          [
+            972,
+            172
+          ]
+        ],
+        "shore": [
+          1005.06,
+          179.93
+        ],
+        "head": [
+          972,
+          172
+        ],
+        "bank": "左岸"
+      },
+      "water": {
+        "depthDatumM": 2.6,
+        "minDepthM": 0.7,
+        "minLevelM": -1.5,
+        "maxLevelM": 1.5
+      },
+      "shoreNode": null,
+      "note": "最终成件的游客抵达栈桥：位于 M 下游段第 21 顶点 [972,172]，是双向行程的下游终到核验点",
+      "addedBy": "canonical",
+      "guidance": {
+        "downstream": {
+          "scope": "downstream",
+          "scopeText": "下行（上游→下游·顺流）",
+          "text": "【下行·顺流】抵 游客抵达栈桥（青溪干流（M / R_MD），局部 E 972 / N 172）走 左岸 34 m 栈桥靠岸；顺流前方按折页次序接续。"
+        },
+        "upstream": {
+          "scope": "upstream",
+          "scopeText": "上行（下游→上游·逆流）",
+          "text": "【上行·逆流】自下游方向沿 青溪干流（M / R_MD） 逆流抵达 游客抵达栈桥，在 左岸 34 m 栈桥靠泊；距上游汇口方向约 153.97 m。"
+        }
+      }
+    }
+  ],
+  "itinerary": {
+    "downstream": [
+      "ST-XG",
+      "ST-C0",
+      "ST-DC",
+      "ST-F1",
+      "ST-C1",
+      "ST-BY",
+      "ST-QM",
+      "ST-T3",
+      "ST-C3",
+      "PIER-ARR"
+    ],
+    "upstream": [
+      "PIER-ARR",
+      "ST-C3",
+      "ST-T3",
+      "ST-QM",
+      "ST-BY",
+      "ST-C1",
+      "ST-F1",
+      "ST-DC",
+      "ST-C0",
+      "ST-XG"
+    ],
+    "branches": [
+      {
+        "id": "B_T2",
+        "name": "东岔短支 T2 支线",
+        "junction": "C0",
+        "reachId": "R_T2",
+        "downstream": [
+          "ST-DC"
+        ],
+        "upstream": [
+          "ST-DC"
+        ]
+      },
+      {
+        "id": "B_MU",
+        "name": "青溪上游 M 支线（北塬方向）",
+        "junction": "C1",
+        "reachId": "R_MU",
+        "downstream": [
+          "ST-BY"
+        ],
+        "upstream": [
+          "ST-BY"
+        ]
+      },
+      {
+        "id": "B_T3",
+        "name": "东河 T3 支线（防洪行政边）",
+        "junction": "C3",
+        "reachId": "R_T3",
+        "downstream": [
+          "ST-T3"
+        ],
+        "upstream": [
+          "ST-T3"
+        ]
+      }
+    ],
+    "directionMeta": {
+      "downstream": {
+        "id": "downstream",
+        "name": "下行行程",
+        "subtitle": "上游 → 下游（顺流）",
+        "arrow": "→"
+      },
+      "upstream": {
+        "id": "upstream",
+        "name": "上行行程",
+        "subtitle": "下游 → 上游（逆流）",
+        "arrow": "←"
+      }
+    }
+  },
+  "sheets": {
+    "count": 4,
+    "clearanceM": 30,
+    "staggerM": 42,
+    "corridorTotalM": 1625.423348742461,
+    "corridorReaches": [
+      "R_T1U",
+      "R_T1D",
+      "R_MM",
+      "R_MD"
+    ],
+    "corridorCoords": [
+      [
+        120,
+        1120
+      ],
+      [
+        230,
+        1075
+      ],
+      [
+        330,
+        1025
+      ],
+      [
+        430,
+        970
+      ],
+      [
+        520,
+        900
+      ],
+      [
+        505,
+        855
+      ],
+      [
+        520,
+        800
+      ],
+      [
+        560,
+        772
+      ],
+      [
+        620,
+        752
+      ],
+      [
+        690,
+        752
+      ],
+      [
+        760,
+        780
+      ],
+      [
+        774,
+        732
+      ],
+      [
+        792,
+        688
+      ],
+      [
+        817,
+        648
+      ],
+      [
+        847,
+        608
+      ],
+      [
+        874,
+        562
+      ],
+      [
+        888,
+        518
+      ],
+      [
+        900,
+        470
+      ],
+      [
+        913,
+        420
+      ],
+      [
+        930,
+        372
+      ],
+      [
+        940,
+        322
+      ],
+      [
+        952,
+        272
+      ],
+      [
+        960,
+        222
+      ],
+      [
+        972,
+        172
+      ],
+      [
+        980,
+        122
+      ],
+      [
+        990,
+        72
+      ],
+      [
+        996,
+        20
+      ]
+    ],
+    "seams": [
+      {
+        "id": "SEAM-1",
+        "index": 1,
+        "chainM": 288.83,
+        "targetChainM": 406.36,
+        "betweenStations": [
+          "ST-XG",
+          "ST-C0"
+        ],
+        "clearanceToNearestStationM": 169.97,
+        "clearanceRequiredM": 30,
+        "staggerM": 42,
+        "offsetSign": 1,
+        "center": [
+          401.22,
+          1033.76
+        ],
+        "normal": [
+          0.48,
+          0.88
+        ],
+        "tangent": [
+          0.88,
+          -0.48
+        ],
+        "line": [
+          [
+            322.36,
+            1077.13
+          ],
+          [
+            480.08,
+            990.39
+          ]
+        ],
+        "note": "接缝避开 ST-XG / ST-C0 之间的停靠点；相对廊道中线向左侧错开 42 m"
+      },
+      {
+        "id": "SEAM-2",
+        "index": 2,
+        "chainM": 716.39,
+        "targetChainM": 812.71,
+        "betweenStations": [
+          "ST-F1",
+          "ST-C1"
+        ],
+        "clearanceToNearestStationM": 104.32,
+        "clearanceRequiredM": 30,
+        "staggerM": 42,
+        "offsetSign": -1,
+        "center": [
+          661.08,
+          710
+        ],
+        "normal": [
+          0,
+          1
+        ],
+        "tangent": [
+          1,
+          0
+        ],
+        "line": [
+          [
+            571.08,
+            710
+          ],
+          [
+            751.08,
+            710
+          ]
+        ],
+        "note": "接缝避开 ST-F1 / ST-C1 之间的停靠点；相对廊道中线向右侧错开 42 m"
+      },
+      {
+        "id": "SEAM-3",
+        "index": 3,
+        "chainM": 1317.94,
+        "targetChainM": 1219.07,
+        "betweenStations": [
+          "ST-C3",
+          "PIER-ARR"
+        ],
+        "clearanceToNearestStationM": 153.52,
+        "clearanceRequiredM": 30,
+        "staggerM": 42,
+        "offsetSign": 1,
+        "center": [
+          981.18,
+          330.27
+        ],
+        "normal": [
+          0.98,
+          0.2
+        ],
+        "tangent": [
+          0.2,
+          -0.98
+        ],
+        "line": [
+          [
+            963.53,
+            418.52
+          ],
+          [
+            998.83,
+            242.02
+          ]
+        ],
+        "note": "接缝避开 ST-C3 / PIER-ARR 之间的停靠点；相对廊道中线向左侧错开 42 m"
+      }
+    ],
+    "sheets": [
+      {
+        "id": "S1",
+        "index": 1,
+        "title": "图幅一 · 河谷漂流折页第 1 幅",
+        "chainStartM": 0,
+        "chainEndM": 288.83,
+        "bbox": {
+          "minE": 30,
+          "maxE": 610,
+          "minN": 810,
+          "maxN": 1210
+        },
+        "stations": [
+          "ST-XG"
+        ],
+        "reaches": [
+          "R_T1U"
+        ],
+        "seamIn": null,
+        "seamOut": "SEAM-1"
+      },
+      {
+        "id": "S2",
+        "index": 2,
+        "title": "图幅二 · 河谷漂流折页第 2 幅",
+        "chainStartM": 288.83,
+        "chainEndM": 716.39,
+        "bbox": {
+          "minE": 30,
+          "maxE": 850,
+          "minN": 620,
+          "maxN": 1210
+        },
+        "stations": [
+          "ST-C0",
+          "ST-DC",
+          "ST-F1"
+        ],
+        "reaches": [
+          "R_T1U",
+          "R_T1D",
+          "R_T2"
+        ],
+        "seamIn": "SEAM-1",
+        "seamOut": "SEAM-2"
+      },
+      {
+        "id": "S3",
+        "index": 3,
+        "title": "图幅三 · 河谷漂流折页第 3 幅",
+        "chainStartM": 716.39,
+        "chainEndM": 1317.94,
+        "bbox": {
+          "minE": 415,
+          "maxE": 1520,
+          "minN": -70,
+          "maxN": 1275
+        },
+        "stations": [
+          "ST-C1",
+          "ST-BY",
+          "ST-QM",
+          "ST-T3",
+          "ST-C3"
+        ],
+        "reaches": [
+          "R_T1D",
+          "R_MM",
+          "R_MD",
+          "R_MU",
+          "R_T3"
+        ],
+        "seamIn": "SEAM-2",
+        "seamOut": "SEAM-3"
+      },
+      {
+        "id": "S4",
+        "index": 4,
+        "title": "图幅四 · 河谷漂流折页第 4 幅",
+        "chainStartM": 1317.94,
+        "chainEndM": 1625.42,
+        "bbox": {
+          "minE": 810,
+          "maxE": 1095.06,
+          "minN": -70,
+          "maxN": 560
+        },
+        "stations": [
+          "PIER-ARR"
+        ],
+        "reaches": [
+          "R_MD"
+        ],
+        "seamIn": "SEAM-3",
+        "seamOut": null
+      }
+    ]
+  },
+  "reroute": {
+    "id": "RR-RIVERSIDE-01",
+    "name": "岸边改道",
+    "entry": "river-generalization-editor",
+    "entryLabel": "河段化简（河流概化）编辑入口",
+    "invariant": "tributary-hidden-on-map-only",
+    "invariantText": "支流仅在图上隐去（渲染/化简层隐藏），矢量来路与停靠可达性不变",
+    "status": "idle",
+    "anchor": null,
+    "snap": null,
+    "originId": "JN",
+    "baselineStationId": "ST-F1",
+    "baselineShoreNode": "L_F1A",
+    "beforeAccessM": null,
+    "afterAccessM": null,
+    "savedDetourM": null,
+    "newDockId": null,
+    "inheritedCard": null,
+    "guidanceIssues": [],
+    "guidanceResolved": false,
+    "events": [],
+    "createdAt": "2026-12-06T22:06:30.078Z",
+    "updatedAt": "2026-12-06T22:06:30.078Z",
+    "handoverNote": null
+  },
+  "instructionArchive": [
+    {
+      "cardId": "LEG-UP-01",
+      "scope": "upstream-only",
+      "scopeText": "仅上游（逆流）行程有效",
+      "text": "【上游行程专用】沿 T2 东岔短支逆流上行，过东岔汇口 C0 后约 60 m，见楔形岸码头（L_F2B）靠泊；下行（顺流）游客请勿按本卡指示改入 T2。"
+    }
+  ],
+  "checks": {
+    "checks": [
+      {
+        "id": "atlas-identity",
+        "label": "图册身份：从制图画布打开「河谷漂流的停靠图册」并沿用仓库要素坐标",
+        "status": "pass",
+        "evidence": "title=\"河谷漂流的停靠图册\" atlasId=river-valley-raft-dock-atlas v1；输入 data/valley_three_tributaries.geojson（valley-three-tributaries-v1）"
+      },
+      {
+        "id": "repo-coordinates-input",
+        "label": "停靠点坐标沿用仓库 GeoJSON 要素坐标（含投影落位与栈桥生成）",
+        "status": "pass",
+        "evidence": "10 站中 10 站带仓库要素引用；全部坐标在 VALLEY-LOCAL-3M 合理域内"
+      },
+      {
+        "id": "dock-upstream-downstream-reachable",
+        "label": "支流隐去后，全部停靠点仍可由上游或下游沿矢量河网抵达",
+        "status": "pass",
+        "evidence": "10 个停靠点在增广河网中全部连通；T2 东岔短支 ST-DC 经 C0 接入，来路「西沟源起漂栈 → C0 东岔汇口 → 东岔短支停靠站」",
+        "perStation": [
+          {
+            "stationId": "ST-XG",
+            "name": "西沟源起漂栈",
+            "connected": true,
+            "reachableFromUpstreamSide": true,
+            "reachableFromDownstreamSide": true,
+            "upstreamApproach": null,
+            "downstreamApproach": {
+              "lengthM": 1352.61,
+              "text": "游客抵达栈桥 → C3 东河入青口 → C1 西沟入青口 → 西沟渡口停靠站 → C0 东岔汇口 → 西沟源起漂栈",
+              "reachesUsed": [
+                "R_MD",
+                "R_MM",
+                "R_T1D",
+                "R_T1U"
+              ]
+            }
+          },
+          {
+            "stationId": "ST-C0",
+            "name": "东岔汇口停靠站",
+            "connected": true,
+            "reachableFromUpstreamSide": true,
+            "reachableFromDownstreamSide": true,
+            "upstreamApproach": {
+              "lengthM": 339.95,
+              "text": "西沟源起漂栈 → C0 东岔汇口 → 东岔汇口停靠站",
+              "reachesUsed": [
+                "R_T1U"
+              ]
+            },
+            "downstreamApproach": {
+              "lengthM": 1012.66,
+              "text": "游客抵达栈桥 → C3 东河入青口 → C1 西沟入青口 → 西沟渡口停靠站 → C0 东岔汇口 → 东岔汇口停靠站",
+              "reachesUsed": [
+                "R_MD",
+                "R_MM",
+                "R_T1D"
+              ]
+            }
+          },
+          {
+            "stationId": "ST-DC",
+            "name": "东岔短支停靠站",
+            "connected": true,
+            "reachableFromUpstreamSide": true,
+            "reachableFromDownstreamSide": true,
+            "upstreamApproach": {
+              "lengthM": 434.83,
+              "text": "西沟源起漂栈 → C0 东岔汇口 → 东岔短支停靠站",
+              "reachesUsed": [
+                "R_T1U",
+                "R_T2"
+              ]
+            },
+            "downstreamApproach": {
+              "lengthM": 1107.54,
+              "text": "游客抵达栈桥 → C3 东河入青口 → C1 西沟入青口 → 西沟渡口停靠站 → C0 东岔汇口 → 东岔短支停靠站",
+              "reachesUsed": [
+                "R_MD",
+                "R_MM",
+                "R_T1D",
+                "R_T2"
+              ]
+            }
+          },
+          {
+            "stationId": "ST-F1",
+            "name": "西沟渡口停靠站",
+            "connected": true,
+            "reachableFromUpstreamSide": true,
+            "reachableFromDownstreamSide": true,
+            "upstreamApproach": {
+              "lengthM": 493.22,
+              "text": "西沟源起漂栈 → C0 东岔汇口 → 西沟渡口停靠站",
+              "reachesUsed": [
+                "R_T1U",
+                "R_T1D"
+              ]
+            },
+            "downstreamApproach": {
+              "lengthM": 859.39,
+              "text": "游客抵达栈桥 → C3 东河入青口 → C1 西沟入青口 → 西沟渡口停靠站",
+              "reachesUsed": [
+                "R_MD",
+                "R_MM",
+                "R_T1D"
+              ]
+            }
+          },
+          {
+            "stationId": "ST-C1",
+            "name": "西沟入青口停靠站",
+            "connected": true,
+            "reachableFromUpstreamSide": true,
+            "reachableFromDownstreamSide": true,
+            "upstreamApproach": {
+              "lengthM": 701.86,
+              "text": "西沟源起漂栈 → C0 东岔汇口 → 西沟渡口停靠站 → C1 西沟入青口 → 西沟入青口停靠站",
+              "reachesUsed": [
+                "R_T1U",
+                "R_T1D"
+              ]
+            },
+            "downstreamApproach": {
+              "lengthM": 650.75,
+              "text": "游客抵达栈桥 → C3 东河入青口 → C1 西沟入青口 → 西沟入青口停靠站",
+              "reachesUsed": [
+                "R_MD",
+                "R_MM"
+              ]
+            }
+          },
+          {
+            "stationId": "ST-BY",
+            "name": "北塬村停靠站",
+            "connected": true,
+            "reachableFromUpstreamSide": true,
+            "reachableFromDownstreamSide": true,
+            "upstreamApproach": {
+              "lengthM": 868.34,
+              "text": "西沟源起漂栈 → C0 东岔汇口 → 西沟渡口停靠站 → C1 西沟入青口 → 北塬村停靠站",
+              "reachesUsed": [
+                "R_T1U",
+                "R_T1D",
+                "R_MU"
+              ]
+            },
+            "downstreamApproach": {
+              "lengthM": 817.23,
+              "text": "游客抵达栈桥 → C3 东河入青口 → C1 西沟入青口 → 北塬村停靠站",
+              "reachesUsed": [
+                "R_MD",
+                "R_MM",
+                "R_MU"
+              ]
+            }
+          },
+          {
+            "stationId": "ST-QM",
+            "name": "青石滩停靠站",
+            "connected": true,
+            "reachableFromUpstreamSide": true,
+            "reachableFromDownstreamSide": true,
+            "upstreamApproach": {
+              "lengthM": 896.57,
+              "text": "西沟源起漂栈 → C0 东岔汇口 → 西沟渡口停靠站 → C1 西沟入青口 → 青石滩停靠站",
+              "reachesUsed": [
+                "R_T1U",
+                "R_T1D",
+                "R_MM"
+              ]
+            },
+            "downstreamApproach": {
+              "lengthM": 456.04,
+              "text": "游客抵达栈桥 → C3 东河入青口 → 青石滩停靠站",
+              "reachesUsed": [
+                "R_MD",
+                "R_MM"
+              ]
+            }
+          },
+          {
+            "stationId": "ST-T3",
+            "name": "东河停靠站",
+            "connected": true,
+            "reachableFromUpstreamSide": true,
+            "reachableFromDownstreamSide": true,
+            "upstreamApproach": {
+              "lengthM": 1231.17,
+              "text": "西沟源起漂栈 → C0 东岔汇口 → 西沟渡口停靠站 → C1 西沟入青口 → C3 东河入青口 → 东河停靠站",
+              "reachesUsed": [
+                "R_T1U",
+                "R_T1D",
+                "R_MM",
+                "R_T3"
+              ]
+            },
+            "downstreamApproach": {
+              "lengthM": 492.66,
+              "text": "游客抵达栈桥 → C3 东河入青口 → 东河停靠站",
+              "reachesUsed": [
+                "R_MD",
+                "R_T3"
+              ]
+            }
+          },
+          {
+            "stationId": "ST-C3",
+            "name": "东河入青口停靠站",
+            "connected": true,
+            "reachableFromUpstreamSide": true,
+            "reachableFromDownstreamSide": true,
+            "upstreamApproach": {
+              "lengthM": 1045.56,
+              "text": "西沟源起漂栈 → C0 东岔汇口 → 西沟渡口停靠站 → C1 西沟入青口 → C3 东河入青口 → 东河入青口停靠站",
+              "reachesUsed": [
+                "R_T1U",
+                "R_T1D",
+                "R_MM"
+              ]
+            },
+            "downstreamApproach": {
+              "lengthM": 307.05,
+              "text": "游客抵达栈桥 → C3 东河入青口 → 东河入青口停靠站",
+              "reachesUsed": [
+                "R_MD"
+              ]
+            }
+          },
+          {
+            "stationId": "PIER-ARR",
+            "name": "游客抵达栈桥",
+            "connected": true,
+            "reachableFromUpstreamSide": true,
+            "reachableFromDownstreamSide": true,
+            "upstreamApproach": {
+              "lengthM": 1352.61,
+              "text": "西沟源起漂栈 → C0 东岔汇口 → 西沟渡口停靠站 → C1 西沟入青口 → C3 东河入青口 → 游客抵达栈桥",
+              "reachesUsed": [
+                "R_T1U",
+                "R_T1D",
+                "R_MM",
+                "R_MD"
+              ]
+            },
+            "downstreamApproach": null
+          }
+        ]
+      },
+      {
+        "id": "bidirectional-fold",
+        "label": "双向行程折页：下行顺流 / 上行逆流次序互为逆序，支线折页齐全",
+        "status": "pass",
+        "evidence": "下行 10 站：ST-XG → ST-C0 → ST-DC → ST-F1 → ST-C1 → ST-BY → ST-QM → ST-T3 → ST-C3 → PIER-ARR；上行逆序；支线 B_T2、B_MU、B_T3"
+      },
+      {
+        "id": "water-level-landing",
+        "label": "换水位核对哪站可上岸（枯水/常水/涨水三档）",
+        "status": "pass",
+        "evidence": "常水位 10/10 可上岸；枯水位 9/10（ST-DC 不可上岸）；涨水位 9/10（ST-BY 不可上岸）"
+      },
+      {
+        "id": "sheet-seams-staggered",
+        "label": "错开相邻图幅的接缝：切缝避开停靠点，相邻接缝侧向交替错排",
+        "status": "pass",
+        "evidence": "4 幅图 / 3 条接缝；最近站间距 104 m ≥ 30 m；错排量 ±42 m 交替；10/10 站全部入幅",
+        "seams": [
+          {
+            "id": "SEAM-1",
+            "chainM": 288.83,
+            "clearanceM": 169.97,
+            "offsetSign": 1,
+            "staggerM": 42
+          },
+          {
+            "id": "SEAM-2",
+            "chainM": 716.39,
+            "clearanceM": 104.32,
+            "offsetSign": -1,
+            "staggerM": 42
+          },
+          {
+            "id": "SEAM-3",
+            "chainM": 1317.94,
+            "clearanceM": 153.52,
+            "offsetSign": 1,
+            "staggerM": 42
+          }
+        ]
+      },
+      {
+        "id": "tributary-hidden-on-map-only",
+        "label": "纸图样张核对：「支流仅在图上隐去」没有改变游客来路",
+        "status": "pass",
+        "evidence": "纸张样张在支流显示/隐去两态下，20 条站点来路签名完全一致；ST-DC（T2）经 C0 的来路「东岔汇口停靠站 → C0 东岔汇口 → 东岔短支停靠站」长 94.88 m，自终到栈桥「游客抵达栈桥 → C3 东河入青口 → C1 西沟入青口 → 西沟渡口停靠站 → C0 东岔汇口 → 东岔短支停靠站」长 1107.54 m。对照朴素 ε=140：T2 被剔除=true、C0 相接=false——故图册坚持读原始矢量网络，隐去仅发生在图面。",
+        "comparedStation": "ST-DC",
+        "routeChanged": false,
+        "signaturesEqual": true,
+        "dcApproach": {
+          "lengthM": 94.88,
+          "text": "东岔汇口停靠站 → C0 东岔汇口 → 东岔短支停靠站",
+          "reachesUsed": [
+            "R_T2"
+          ]
+        },
+        "dcFromArrivalPier": {
+          "lengthM": 1107.54,
+          "text": "游客抵达栈桥 → C3 东河入青口 → C1 西沟入青口 → 西沟渡口停靠站 → C0 东岔汇口 → 东岔短支停靠站"
+        },
+        "naiveGeneralizationContrast": {
+          "eps": 140,
+          "dropped": [
+            "T2"
+          ],
+          "c0Connected": false,
+          "wouldLoseT2Approach": true
+        }
+      },
+      {
+        "id": "arrival-pier",
+        "label": "从最终成件查验「游客抵达的栈桥」",
+        "status": true,
+        "evidence": "PIER-ARR「游客抵达栈桥」@(972,172)，栈桥 34 m（左岸），自西沟源站来路 1352.61 m"
+      }
+    ],
+    "pass": 7,
+    "fail": 0,
+    "warn": 0,
+    "allPass": true
+  },
+  "versionHistory": [
+    {
+      "version": 1,
+      "at": "2026-12-06T22:06:30.078Z",
+      "action": "create-atlas",
+      "detail": "从制图画布打开「河谷漂流的停靠图册」，沿用仓库要素坐标装配 10 个停靠站"
+    }
+  ]
+}

@@ -6,7 +6,10 @@
   "scripts": {
     "start": "bash start.sh",
     "serve": "python3 -m http.server 8000 --bind 127.0.0.1",
-    "test": "node tests/run_checks.js",
+    "test": "node tests/run_checks.js && node tests/run_atlas_checks.js",
+    "atlas:test": "node tests/run_atlas_checks.js",
+    "atlas:build": "node tools/build_atlas_docs.js",
+    "atlas:sheets": "python3 -I tools/make_atlas_sheets.py",
     "recompute": "python3 tools/recompute_confluences.py",
     "diagram": "python3 tools/make_operation_diagram.py"
   },

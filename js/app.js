@@ -411,6 +411,15 @@
       }
     }
 
+    // ---- 停靠图册叠加层：js/atlas-ui.js 注册（成品从制图画布取回） ----
+    if (window.AtlasCanvasHook && typeof window.AtlasCanvasHook.collect === 'function') {
+      try {
+        out.push(...window.AtlasCanvasHook.collect({ project, view: v, state, Core }));
+      } catch (err) {
+        console.warn('AtlasCanvasHook collect failed:', err);
+      }
+    }
+
     // ---- 比例尺 ----
     {
       const target = 120;
@@ -1150,4 +1159,33 @@
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
+
+  // ---------------- 对外编程 API：停靠图册子系统回写制图编辑状态 ----------------
+  window.CartoCanvas = {
+    getState() {
+      return {
+        method: state.method,
+        eps: state.eps,
+        purpose: state.purpose,
+        strokeScale: state.strokeScale,
+        labels: state.labels,
+        grid: state.grid,
+        overrides: state.overrides,
+        layers: { ...state.layers },
+      };
+    },
+    setGeneralization(patch) {
+      patch = patch || {};
+      if (patch.method === 'locked' || patch.method === 'naive') setMethod(patch.method);
+      if (Number.isFinite(Number(patch.eps))) setEps(Number(patch.eps));
+      if (patch.purpose) {
+        const b = document.querySelector(`[data-purpose="${patch.purpose}"]`);
+        if (b) b.click();
+      }
+      return this.getState();
+    },
+    render() { renderAll(); },
+    toast(msg) { toast(msg); },
+    getSample() { return state.sample; },
+  };
 })();

@@ -1,0 +1,723 @@
+{
+  "generatedAt": "2026-12-06T22:06:30.108Z",
+  "generator": "tools/build_atlas_docs.js",
+  "atlasId": "river-valley-raft-dock-atlas",
+  "title": "河谷漂流的停靠图册",
+  "sourceInput": "data/valley_three_tributaries.geojson",
+  "crs": "VALLEY-LOCAL-3M",
+  "docVersion": 4,
+  "invariant": {
+    "id": "tributary-hidden-on-map-only",
+    "text": "支流仅在图上隐去（渲染/化简层隐藏），矢量来路与停靠可达性不变"
+  },
+  "layout": {
+    "count": 4,
+    "clearanceM": 30,
+    "staggerM": 42,
+    "corridorTotalM": 1625.423348742461,
+    "corridorReaches": [
+      "R_T1U",
+      "R_T1D",
+      "R_MM",
+      "R_MD"
+    ],
+    "corridorCoords": [
+      [
+        120,
+        1120
+      ],
+      [
+        230,
+        1075
+      ],
+      [
+        330,
+        1025
+      ],
+      [
+        430,
+        970
+      ],
+      [
+        520,
+        900
+      ],
+      [
+        505,
+        855
+      ],
+      [
+        520,
+        800
+      ],
+      [
+        560,
+        772
+      ],
+      [
+        620,
+        752
+      ],
+      [
+        690,
+        752
+      ],
+      [
+        760,
+        780
+      ],
+      [
+        774,
+        732
+      ],
+      [
+        792,
+        688
+      ],
+      [
+        817,
+        648
+      ],
+      [
+        847,
+        608
+      ],
+      [
+        874,
+        562
+      ],
+      [
+        888,
+        518
+      ],
+      [
+        900,
+        470
+      ],
+      [
+        913,
+        420
+      ],
+      [
+        930,
+        372
+      ],
+      [
+        940,
+        322
+      ],
+      [
+        952,
+        272
+      ],
+      [
+        960,
+        222
+      ],
+      [
+        972,
+        172
+      ],
+      [
+        980,
+        122
+      ],
+      [
+        990,
+        72
+      ],
+      [
+        996,
+        20
+      ]
+    ],
+    "seams": [
+      {
+        "id": "SEAM-1",
+        "index": 1,
+        "chainM": 288.83,
+        "targetChainM": 406.36,
+        "betweenStations": [
+          "ST-XG",
+          "ST-C0"
+        ],
+        "clearanceToNearestStationM": 169.97,
+        "clearanceRequiredM": 30,
+        "staggerM": 42,
+        "offsetSign": 1,
+        "center": [
+          401.22,
+          1033.76
+        ],
+        "normal": [
+          0.48,
+          0.88
+        ],
+        "tangent": [
+          0.88,
+          -0.48
+        ],
+        "line": [
+          [
+            322.36,
+            1077.13
+          ],
+          [
+            480.08,
+            990.39
+          ]
+        ],
+        "note": "接缝避开 ST-XG / ST-C0 之间的停靠点；相对廊道中线向左侧错开 42 m"
+      },
+      {
+        "id": "SEAM-2",
+        "index": 2,
+        "chainM": 716.39,
+        "targetChainM": 812.71,
+        "betweenStations": [
+          "ST-F1",
+          "ST-C1"
+        ],
+        "clearanceToNearestStationM": 104.32,
+        "clearanceRequiredM": 30,
+        "staggerM": 42,
+        "offsetSign": -1,
+        "center": [
+          661.08,
+          710
+        ],
+        "normal": [
+          0,
+          1
+        ],
+        "tangent": [
+          1,
+          0
+        ],
+        "line": [
+          [
+            571.08,
+            710
+          ],
+          [
+            751.08,
+            710
+          ]
+        ],
+        "note": "接缝避开 ST-F1 / ST-C1 之间的停靠点；相对廊道中线向右侧错开 42 m"
+      },
+      {
+        "id": "SEAM-3",
+        "index": 3,
+        "chainM": 1317.94,
+        "targetChainM": 1219.07,
+        "betweenStations": [
+          "ST-C3",
+          "PIER-ARR"
+        ],
+        "clearanceToNearestStationM": 153.52,
+        "clearanceRequiredM": 30,
+        "staggerM": 42,
+        "offsetSign": 1,
+        "center": [
+          981.18,
+          330.27
+        ],
+        "normal": [
+          0.98,
+          0.2
+        ],
+        "tangent": [
+          0.2,
+          -0.98
+        ],
+        "line": [
+          [
+            963.53,
+            418.52
+          ],
+          [
+            998.83,
+            242.02
+          ]
+        ],
+        "note": "接缝避开 ST-C3 / PIER-ARR 之间的停靠点；相对廊道中线向左侧错开 42 m"
+      }
+    ],
+    "sheets": [
+      {
+        "id": "S1",
+        "index": 1,
+        "title": "图幅一 · 河谷漂流折页第 1 幅",
+        "chainStartM": 0,
+        "chainEndM": 288.83,
+        "bbox": {
+          "minE": 30,
+          "maxE": 610,
+          "minN": 810,
+          "maxN": 1210
+        },
+        "stations": [
+          "ST-XG"
+        ],
+        "reaches": [
+          "R_T1U"
+        ],
+        "seamIn": null,
+        "seamOut": "SEAM-1"
+      },
+      {
+        "id": "S2",
+        "index": 2,
+        "title": "图幅二 · 河谷漂流折页第 2 幅",
+        "chainStartM": 288.83,
+        "chainEndM": 716.39,
+        "bbox": {
+          "minE": 30,
+          "maxE": 850,
+          "minN": 620,
+          "maxN": 1210
+        },
+        "stations": [
+          "ST-C0",
+          "ST-DC",
+          "ST-F1",
+          "DOCK-RR1"
+        ],
+        "reaches": [
+          "R_T1U",
+          "R_T1D",
+          "R_T2"
+        ],
+        "seamIn": "SEAM-1",
+        "seamOut": "SEAM-2"
+      },
+      {
+        "id": "S3",
+        "index": 3,
+        "title": "图幅三 · 河谷漂流折页第 3 幅",
+        "chainStartM": 716.39,
+        "chainEndM": 1317.94,
+        "bbox": {
+          "minE": 415,
+          "maxE": 1520,
+          "minN": -70,
+          "maxN": 1275
+        },
+        "stations": [
+          "ST-C1",
+          "ST-BY",
+          "ST-QM",
+          "ST-T3",
+          "ST-C3"
+        ],
+        "reaches": [
+          "R_T1D",
+          "R_MM",
+          "R_MD",
+          "R_MU",
+          "R_T3"
+        ],
+        "seamIn": "SEAM-2",
+        "seamOut": "SEAM-3"
+      },
+      {
+        "id": "S4",
+        "index": 4,
+        "title": "图幅四 · 河谷漂流折页第 4 幅",
+        "chainStartM": 1317.94,
+        "chainEndM": 1625.42,
+        "bbox": {
+          "minE": 810,
+          "maxE": 1095.06,
+          "minN": -70,
+          "maxN": 560
+        },
+        "stations": [
+          "PIER-ARR"
+        ],
+        "reaches": [
+          "R_MD"
+        ],
+        "seamIn": "SEAM-3",
+        "seamOut": null
+      }
+    ]
+  },
+  "stationIds": [
+    {
+      "id": "ST-XG",
+      "name": "西沟源起漂栈",
+      "kind": "dock",
+      "pos": [
+        230,
+        1075
+      ],
+      "reachId": "R_T1U",
+      "corridorChainM": 118.85,
+      "pier": {
+        "id": "PIER-ST-XG",
+        "lengthM": 20,
+        "coords": [
+          [
+            237.57,
+            1093.51
+          ],
+          [
+            230,
+            1075
+          ]
+        ],
+        "shore": [
+          237.57,
+          1093.51
+        ],
+        "head": [
+          230,
+          1075
+        ],
+        "bank": "左岸"
+      }
+    },
+    {
+      "id": "ST-C0",
+      "name": "东岔汇口停靠站",
+      "kind": "junction-stop",
+      "pos": [
+        520,
+        900
+      ],
+      "reachId": "R_T1D",
+      "corridorChainM": 458.8,
+      "pier": {
+        "id": "PIER-ST-C0",
+        "lengthM": 24,
+        "coords": [
+          [
+            497.23,
+            907.59
+          ],
+          [
+            520,
+            900
+          ]
+        ],
+        "shore": [
+          497.23,
+          907.59
+        ],
+        "head": [
+          520,
+          900
+        ],
+        "bank": "右岸"
+      }
+    },
+    {
+      "id": "ST-DC",
+      "name": "东岔短支停靠站",
+      "kind": "dock",
+      "pos": [
+        598,
+        846
+      ],
+      "reachId": "R_T2",
+      "corridorChainM": 458.8,
+      "pier": {
+        "id": "PIER-ST-DC",
+        "lengthM": 18,
+        "coords": [
+          [
+            587.36,
+            831.48
+          ],
+          [
+            598,
+            846
+          ]
+        ],
+        "shore": [
+          587.36,
+          831.48
+        ],
+        "head": [
+          598,
+          846
+        ],
+        "bank": "左岸"
+      }
+    },
+    {
+      "id": "ST-F1",
+      "name": "西沟渡口停靠站",
+      "kind": "ferry-dock",
+      "pos": [
+        560,
+        772
+      ],
+      "reachId": "R_T1D",
+      "corridorChainM": 612.07,
+      "pier": {
+        "id": "PIER-ST-F1",
+        "lengthM": 22,
+        "coords": [
+          [
+            572.62,
+            790.02
+          ],
+          [
+            560,
+            772
+          ]
+        ],
+        "shore": [
+          572.62,
+          790.02
+        ],
+        "head": [
+          560,
+          772
+        ],
+        "bank": "左岸"
+      }
+    },
+    {
+      "id": "ST-C1",
+      "name": "西沟入青口停靠站",
+      "kind": "junction-stop",
+      "pos": [
+        760,
+        780
+      ],
+      "reachId": "R_MM",
+      "corridorChainM": 820.71,
+      "pier": {
+        "id": "PIER-ST-C1",
+        "lengthM": 26,
+        "coords": [
+          [
+            784.96,
+            787.28
+          ],
+          [
+            760,
+            780
+          ]
+        ],
+        "shore": [
+          784.96,
+          787.28
+        ],
+        "head": [
+          760,
+          780
+        ],
+        "bank": "左岸"
+      }
+    },
+    {
+      "id": "ST-BY",
+      "name": "北塬村停靠站",
+      "kind": "dock",
+      "pos": [
+        851.88,
+        918.47
+      ],
+      "reachId": "R_MU",
+      "corridorChainM": 820.71,
+      "pier": {
+        "id": "PIER-ST-BY",
+        "lengthM": 22,
+        "coords": [
+          [
+            833.02,
+            929.79
+          ],
+          [
+            851.88,
+            918.47
+          ]
+        ],
+        "shore": [
+          833.02,
+          929.79
+        ],
+        "head": [
+          851.88,
+          918.47
+        ],
+        "bank": "右岸"
+      }
+    },
+    {
+      "id": "ST-QM",
+      "name": "青石滩停靠站",
+      "kind": "dock",
+      "pos": [
+        847,
+        608
+      ],
+      "reachId": "R_MM",
+      "corridorChainM": 1015.42,
+      "pier": {
+        "id": "PIER-ST-QM",
+        "lengthM": 20,
+        "coords": [
+          [
+            863,
+            620
+          ],
+          [
+            847,
+            608
+          ]
+        ],
+        "shore": [
+          863,
+          620
+        ],
+        "head": [
+          847,
+          608
+        ],
+        "bank": "左岸"
+      }
+    },
+    {
+      "id": "ST-T3",
+      "name": "东河停靠站",
+      "kind": "dock",
+      "pos": [
+        1080,
+        515
+      ],
+      "reachId": "R_T3",
+      "corridorChainM": 1164.41,
+      "pier": {
+        "id": "PIER-ST-T3",
+        "lengthM": 20,
+        "coords": [
+          [
+            1086.73,
+            496.17
+          ],
+          [
+            1080,
+            515
+          ]
+        ],
+        "shore": [
+          1086.73,
+          496.17
+        ],
+        "head": [
+          1080,
+          515
+        ],
+        "bank": "左岸"
+      }
+    },
+    {
+      "id": "ST-C3",
+      "name": "东河入青口停靠站",
+      "kind": "junction-stop",
+      "pos": [
+        900,
+        470
+      ],
+      "reachId": "R_MD",
+      "corridorChainM": 1164.41,
+      "pier": {
+        "id": "PIER-ST-C3",
+        "lengthM": 26,
+        "coords": [
+          [
+            874.84,
+            463.46
+          ],
+          [
+            900,
+            470
+          ]
+        ],
+        "shore": [
+          874.84,
+          463.46
+        ],
+        "head": [
+          900,
+          470
+        ],
+        "bank": "右岸"
+      }
+    },
+    {
+      "id": "PIER-ARR",
+      "name": "游客抵达栈桥",
+      "kind": "arrival-pier",
+      "pos": [
+        972,
+        172
+      ],
+      "reachId": "R_MD",
+      "corridorChainM": 1471.46,
+      "pier": {
+        "id": "PIER-PIER-ARR",
+        "lengthM": 34,
+        "coords": [
+          [
+            1005.06,
+            179.93
+          ],
+          [
+            972,
+            172
+          ]
+        ],
+        "shore": [
+          1005.06,
+          179.93
+        ],
+        "head": [
+          972,
+          172
+        ],
+        "bank": "左岸"
+      }
+    },
+    {
+      "id": "DOCK-RR1",
+      "name": "岸边改道停靠点",
+      "kind": "reroute-dock",
+      "pos": [
+        628,
+        824
+      ],
+      "reachId": "R_T2",
+      "corridorChainM": 458.8,
+      "pier": {
+        "id": "PIER-DOCK-RR1",
+        "lengthM": 26,
+        "coords": [
+          [
+            612.62,
+            803.03
+          ],
+          [
+            628,
+            824
+          ]
+        ],
+        "shore": [
+          612.62,
+          803.03
+        ],
+        "head": [
+          628,
+          824
+        ],
+        "bank": "左岸"
+      }
+    }
+  ]
+}

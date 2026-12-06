@@ -1,0 +1,227 @@
+{
+  "generatedAt": "2026-12-06T22:06:30.109Z",
+  "invariant": "支流仅在图上隐去（渲染/化简层隐藏），矢量来路与停靠可达性不变",
+  "documents": [
+    {
+      "label": "live 初始图册（v1）",
+      "artifactRole": "live-document",
+      "docVersion": 1,
+      "title": "河谷漂流的停靠图册",
+      "stationCount": 10,
+      "rerouteStatus": "idle",
+      "reroute": null,
+      "sheets": {
+        "count": 4,
+        "seams": 3
+      },
+      "checks": [
+        {
+          "id": "atlas-identity",
+          "status": "pass",
+          "label": "图册身份：从制图画布打开「河谷漂流的停靠图册」并沿用仓库要素坐标"
+        },
+        {
+          "id": "repo-coordinates-input",
+          "status": "pass",
+          "label": "停靠点坐标沿用仓库 GeoJSON 要素坐标（含投影落位与栈桥生成）"
+        },
+        {
+          "id": "dock-upstream-downstream-reachable",
+          "status": "pass",
+          "label": "支流隐去后，全部停靠点仍可由上游或下游沿矢量河网抵达"
+        },
+        {
+          "id": "bidirectional-fold",
+          "status": "pass",
+          "label": "双向行程折页：下行顺流 / 上行逆流次序互为逆序，支线折页齐全"
+        },
+        {
+          "id": "water-level-landing",
+          "status": "pass",
+          "label": "换水位核对哪站可上岸（枯水/常水/涨水三档）"
+        },
+        {
+          "id": "sheet-seams-staggered",
+          "status": "pass",
+          "label": "错开相邻图幅的接缝：切缝避开停靠点，相邻接缝侧向交替错排"
+        },
+        {
+          "id": "tributary-hidden-on-map-only",
+          "status": "pass",
+          "label": "纸图样张核对：「支流仅在图上隐去」没有改变游客来路"
+        },
+        {
+          "id": "arrival-pier",
+          "status": true,
+          "label": "从最终成件查验「游客抵达的栈桥」"
+        }
+      ],
+      "allPass": true,
+      "failCount": 0,
+      "warnCount": 0
+    },
+    {
+      "label": "岸边改道接手样本（中断态 v2）",
+      "artifactRole": "handover-sample",
+      "docVersion": 2,
+      "title": "河谷漂流的停靠图册",
+      "stationCount": 11,
+      "rerouteStatus": "awaiting-guidance-fix",
+      "reroute": {
+        "newDockId": "DOCK-RR1",
+        "beforeAccessM": 318,
+        "afterAccessM": 165.75,
+        "savedDetourM": 152.25,
+        "guidanceIssues": [
+          {
+            "code": "direction-scope-mismatch",
+            "direction": "downstream",
+            "actualScope": "upstream-only",
+            "cardId": "LEG-UP-01",
+            "message": "下游游客将收到只在上游（逆流）有效的码头指示，方向适用范围不匹配"
+          }
+        ],
+        "guidanceResolved": false
+      },
+      "sheets": {
+        "count": 4,
+        "seams": 3
+      },
+      "checks": [
+        {
+          "id": "atlas-identity",
+          "status": "pass",
+          "label": "图册身份：从制图画布打开「河谷漂流的停靠图册」并沿用仓库要素坐标"
+        },
+        {
+          "id": "repo-coordinates-input",
+          "status": "pass",
+          "label": "停靠点坐标沿用仓库 GeoJSON 要素坐标（含投影落位与栈桥生成）"
+        },
+        {
+          "id": "dock-upstream-downstream-reachable",
+          "status": "pass",
+          "label": "支流隐去后，全部停靠点仍可由上游或下游沿矢量河网抵达"
+        },
+        {
+          "id": "bidirectional-fold",
+          "status": "pass",
+          "label": "双向行程折页：下行顺流 / 上行逆流次序互为逆序，支线折页齐全"
+        },
+        {
+          "id": "water-level-landing",
+          "status": "pass",
+          "label": "换水位核对哪站可上岸（枯水/常水/涨水三档）"
+        },
+        {
+          "id": "sheet-seams-staggered",
+          "status": "pass",
+          "label": "错开相邻图幅的接缝：切缝避开停靠点，相邻接缝侧向交替错排"
+        },
+        {
+          "id": "tributary-hidden-on-map-only",
+          "status": "pass",
+          "label": "纸图样张核对：「支流仅在图上隐去」没有改变游客来路"
+        },
+        {
+          "id": "arrival-pier",
+          "status": true,
+          "label": "从最终成件查验「游客抵达的栈桥」"
+        },
+        {
+          "id": "reroute-handover-state",
+          "status": "pass",
+          "label": "「岸边改道」接手样本：已补点省绕路，方向指示问题待接手处理"
+        }
+      ],
+      "allPass": true,
+      "failCount": 0,
+      "warnCount": 0
+    },
+    {
+      "label": "最终成件（v4）",
+      "artifactRole": "final-artifact",
+      "docVersion": 4,
+      "title": "河谷漂流的停靠图册",
+      "stationCount": 11,
+      "rerouteStatus": "completed",
+      "reroute": {
+        "newDockId": "DOCK-RR1",
+        "beforeAccessM": 318,
+        "afterAccessM": 165.75,
+        "savedDetourM": 152.25,
+        "guidanceIssues": [],
+        "guidanceResolved": true
+      },
+      "sheets": {
+        "count": 4,
+        "seams": 3
+      },
+      "checks": [
+        {
+          "id": "atlas-identity",
+          "status": "pass",
+          "label": "图册身份：从制图画布打开「河谷漂流的停靠图册」并沿用仓库要素坐标"
+        },
+        {
+          "id": "repo-coordinates-input",
+          "status": "pass",
+          "label": "停靠点坐标沿用仓库 GeoJSON 要素坐标（含投影落位与栈桥生成）"
+        },
+        {
+          "id": "dock-upstream-downstream-reachable",
+          "status": "pass",
+          "label": "支流隐去后，全部停靠点仍可由上游或下游沿矢量河网抵达"
+        },
+        {
+          "id": "bidirectional-fold",
+          "status": "pass",
+          "label": "双向行程折页：下行顺流 / 上行逆流次序互为逆序，支线折页齐全"
+        },
+        {
+          "id": "water-level-landing",
+          "status": "pass",
+          "label": "换水位核对哪站可上岸（枯水/常水/涨水三档）"
+        },
+        {
+          "id": "sheet-seams-staggered",
+          "status": "pass",
+          "label": "错开相邻图幅的接缝：切缝避开停靠点，相邻接缝侧向交替错排"
+        },
+        {
+          "id": "tributary-hidden-on-map-only",
+          "status": "pass",
+          "label": "纸图样张核对：「支流仅在图上隐去」没有改变游客来路"
+        },
+        {
+          "id": "arrival-pier",
+          "status": true,
+          "label": "从最终成件查验「游客抵达的栈桥」"
+        },
+        {
+          "id": "reroute-nearest-snap",
+          "status": "pass",
+          "label": "岸边改道：沿最近河段补停靠点（停靠头严格落河）"
+        },
+        {
+          "id": "reroute-saves-detour",
+          "status": "pass",
+          "label": "补停靠点节省绕路（集合点接入里程前后对比）"
+        },
+        {
+          "id": "reroute-direction-guidance",
+          "status": "pass",
+          "label": "下游游客不再收到只在上游有效的码头指示（双向指示按流向校验）"
+        },
+        {
+          "id": "reroute-resume-and-retrieve",
+          "status": "pass",
+          "label": "中断后续办：样本/检查点可载入，成品可在制图画布取回"
+        }
+      ],
+      "allPass": true,
+      "failCount": 0,
+      "warnCount": 0
+    }
+  ]
+}

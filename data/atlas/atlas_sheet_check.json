@@ -1,0 +1,906 @@
+{
+  "generatedAt": "2026-12-06T22:06:30.150191+00:00",
+  "tool": "tools/make_atlas_sheets.py",
+  "allPass": true,
+  "checks": [
+    {
+      "id": "final-identity",
+      "label": "最终成件身份为「河谷漂流的停靠图册」v4",
+      "status": "pass",
+      "evidence": "title=河谷漂流的停靠图册 version=v4 role=final-artifact"
+    },
+    {
+      "id": "repo-coordinate-reuse",
+      "label": "全部站点坐标引用可回溯到仓库 GeoJSON 要素且独立投影一致",
+      "status": "pass",
+      "evidence": "11 站核对；不一致 0 项 []"
+    },
+    {
+      "id": "hidden-tributary-route-invariant",
+      "label": "纸图样张核对：「支流仅在图上隐去」未改变任何站点来路签名",
+      "status": "pass",
+      "evidence": "22 对来路签名显示/隐去完全一致=True（sha256:5b959c5b29ca）；ST-DC←C0 路径 94.88 m，经过 ['R_T2']；ST-DC←PIER-ARR 1107.53 m；ST-DC←ST-XG 434.82 m"
+    },
+    {
+      "id": "naive-eps140-contrast",
+      "label": "反例对照：朴素法 ε=140 真的删掉 T2 并使 C0 脱接（故图册不能用化简几何算来路）",
+      "status": "pass",
+      "evidence": "Python RDP ε=140 后 T2 仅 2 点、长 132.1 m < 140 → 剔除；Node Core 实跑 dropped=['T2']，C0 connected=False"
+    },
+    {
+      "id": "arrival-pier-inspection",
+      "label": "从最终成件查验「游客抵达的栈桥」",
+      "status": "pass",
+      "evidence": "id=PIER-ARR name=游客抵达栈桥 kind=arrival-pier pos=[972, 172] pierLength=34 m；ST-XG→PIER-ARR 独立最短路 1352.6 m，经过 ['R_MD', 'R_MM', 'R_T1D', 'R_T1U']"
+    },
+    {
+      "id": "sheet-seams-staggered",
+      "label": "相邻图幅接缝错开：避站净距 + 相邻接缝法向交替错排 + 站点全覆盖",
+      "status": "pass",
+      "evidence": "4 幅 3 缝；净距最小 104.3 m ≥ 30；错排符号序列 [1, -1, 1]，量值 ±42；站点入幅 11/11"
+    },
+    {
+      "id": "riverside-reroute-final",
+      "label": "岸边改道完成：最近河段补点、省绕路为正、下游指示不再上游专用",
+      "status": "pass",
+      "evidence": "status=completed dock=DOCK-RR1@R_T2；接入 318→165.75 m，省 152.25 m；issues=[]；下行 scope=downstream，上行 scope=upstream"
+    },
+    {
+      "id": "water-level-landing-recheck",
+      "label": "换水位核对可上岸站（Python 独立规则复算）",
+      "status": "pass",
+      "evidence": "枯水 -1.2 m ST-DC 可上岸=False（应为 False）；涨水 +1.1 m ST-BY 可上岸=False（应为 False）；常水 0 m 全部 11 站可上岸=True"
+    },
+    {
+      "id": "paper-svg-artifacts",
+      "label": "纸图样张（4 分幅 + 拼版 + 双态核对样张）均为合法 SVG 且含题面关键文案",
+      "status": "pass",
+      "evidence": "10 个 SVG 全部 XML 解析通过；关键文案检查 True"
+    }
+  ],
+  "signatures": {
+    "show": {
+      "XG>ST-XG": {
+        "lengthM": 0.0,
+        "reachesUsed": [],
+        "nodes": [
+          "STN::ST-XG"
+        ]
+      },
+      "XG>ST-C0": {
+        "lengthM": 339.95,
+        "reachesUsed": [
+          "R_T1U"
+        ],
+        "nodes": [
+          "STN::ST-XG",
+          "C0",
+          "STN::ST-C0"
+        ]
+      },
+      "XG>ST-DC": {
+        "lengthM": 434.82,
+        "reachesUsed": [
+          "R_T1U",
+          "R_T2"
+        ],
+        "nodes": [
+          "STN::ST-XG",
+          "C0",
+          "STN::ST-DC"
+        ]
+      },
+      "XG>ST-F1": {
+        "lengthM": 493.22,
+        "reachesUsed": [
+          "R_T1D",
+          "R_T1U"
+        ],
+        "nodes": [
+          "STN::ST-XG",
+          "C0",
+          "STN::ST-F1"
+        ]
+      },
+      "XG>ST-C1": {
+        "lengthM": 701.85,
+        "reachesUsed": [
+          "R_T1D",
+          "R_T1U"
+        ],
+        "nodes": [
+          "STN::ST-XG",
+          "C0",
+          "STN::ST-F1",
+          "C1",
+          "STN::ST-C1"
+        ]
+      },
+      "XG>ST-BY": {
+        "lengthM": 868.34,
+        "reachesUsed": [
+          "R_MU",
+          "R_T1D",
+          "R_T1U"
+        ],
+        "nodes": [
+          "STN::ST-XG",
+          "C0",
+          "STN::ST-F1",
+          "C1",
+          "STN::ST-BY"
+        ]
+      },
+      "XG>ST-QM": {
+        "lengthM": 896.56,
+        "reachesUsed": [
+          "R_MM",
+          "R_T1D",
+          "R_T1U"
+        ],
+        "nodes": [
+          "STN::ST-XG",
+          "C0",
+          "STN::ST-F1",
+          "C1",
+          "STN::ST-QM"
+        ]
+      },
+      "XG>ST-T3": {
+        "lengthM": 1231.16,
+        "reachesUsed": [
+          "R_MM",
+          "R_T1D",
+          "R_T1U",
+          "R_T3"
+        ],
+        "nodes": [
+          "STN::ST-XG",
+          "C0",
+          "STN::ST-F1",
+          "C1",
+          "C3",
+          "STN::ST-T3"
+        ]
+      },
+      "XG>ST-C3": {
+        "lengthM": 1045.55,
+        "reachesUsed": [
+          "R_MM",
+          "R_T1D",
+          "R_T1U"
+        ],
+        "nodes": [
+          "STN::ST-XG",
+          "C0",
+          "STN::ST-F1",
+          "C1",
+          "C3",
+          "STN::ST-C3"
+        ]
+      },
+      "XG>PIER-ARR": {
+        "lengthM": 1352.6,
+        "reachesUsed": [
+          "R_MD",
+          "R_MM",
+          "R_T1D",
+          "R_T1U"
+        ],
+        "nodes": [
+          "STN::ST-XG",
+          "C0",
+          "STN::ST-F1",
+          "C1",
+          "C3",
+          "STN::PIER-ARR"
+        ]
+      },
+      "XG>DOCK-RR1": {
+        "lengthM": 472.02,
+        "reachesUsed": [
+          "R_T1U",
+          "R_T2"
+        ],
+        "nodes": [
+          "STN::ST-XG",
+          "C0",
+          "STN::DOCK-RR1"
+        ]
+      },
+      "PIER>ST-XG": {
+        "lengthM": 1352.6,
+        "reachesUsed": [
+          "R_MD",
+          "R_MM",
+          "R_T1D",
+          "R_T1U"
+        ],
+        "nodes": [
+          "STN::PIER-ARR",
+          "C3",
+          "C1",
+          "STN::ST-F1",
+          "C0",
+          "STN::ST-XG"
+        ]
+      },
+      "PIER>ST-C0": {
+        "lengthM": 1012.66,
+        "reachesUsed": [
+          "R_MD",
+          "R_MM",
+          "R_T1D"
+        ],
+        "nodes": [
+          "STN::PIER-ARR",
+          "C3",
+          "C1",
+          "STN::ST-F1",
+          "C0",
+          "STN::ST-C0"
+        ]
+      },
+      "PIER>ST-DC": {
+        "lengthM": 1107.53,
+        "reachesUsed": [
+          "R_MD",
+          "R_MM",
+          "R_T1D",
+          "R_T2"
+        ],
+        "nodes": [
+          "STN::PIER-ARR",
+          "C3",
+          "C1",
+          "STN::ST-F1",
+          "C0",
+          "STN::ST-DC"
+        ]
+      },
+      "PIER>ST-F1": {
+        "lengthM": 859.39,
+        "reachesUsed": [
+          "R_MD",
+          "R_MM",
+          "R_T1D"
+        ],
+        "nodes": [
+          "STN::PIER-ARR",
+          "C3",
+          "C1",
+          "STN::ST-F1"
+        ]
+      },
+      "PIER>ST-C1": {
+        "lengthM": 650.75,
+        "reachesUsed": [
+          "R_MD",
+          "R_MM"
+        ],
+        "nodes": [
+          "STN::PIER-ARR",
+          "C3",
+          "C1",
+          "STN::ST-C1"
+        ]
+      },
+      "PIER>ST-BY": {
+        "lengthM": 817.23,
+        "reachesUsed": [
+          "R_MD",
+          "R_MM",
+          "R_MU"
+        ],
+        "nodes": [
+          "STN::PIER-ARR",
+          "C3",
+          "C1",
+          "STN::ST-BY"
+        ]
+      },
+      "PIER>ST-QM": {
+        "lengthM": 456.04,
+        "reachesUsed": [
+          "R_MD",
+          "R_MM"
+        ],
+        "nodes": [
+          "STN::PIER-ARR",
+          "C3",
+          "STN::ST-QM"
+        ]
+      },
+      "PIER>ST-T3": {
+        "lengthM": 492.66,
+        "reachesUsed": [
+          "R_MD",
+          "R_T3"
+        ],
+        "nodes": [
+          "STN::PIER-ARR",
+          "C3",
+          "STN::ST-T3"
+        ]
+      },
+      "PIER>ST-C3": {
+        "lengthM": 307.05,
+        "reachesUsed": [
+          "R_MD"
+        ],
+        "nodes": [
+          "STN::PIER-ARR",
+          "C3",
+          "STN::ST-C3"
+        ]
+      },
+      "PIER>PIER-ARR": {
+        "lengthM": 0.0,
+        "reachesUsed": [],
+        "nodes": [
+          "STN::PIER-ARR"
+        ]
+      },
+      "PIER>DOCK-RR1": {
+        "lengthM": 1144.73,
+        "reachesUsed": [
+          "R_MD",
+          "R_MM",
+          "R_T1D",
+          "R_T2"
+        ],
+        "nodes": [
+          "STN::PIER-ARR",
+          "C3",
+          "C1",
+          "STN::ST-F1",
+          "C0",
+          "STN::DOCK-RR1"
+        ]
+      }
+    },
+    "hide": {
+      "XG>ST-XG": {
+        "lengthM": 0.0,
+        "reachesUsed": [],
+        "nodes": [
+          "STN::ST-XG"
+        ]
+      },
+      "XG>ST-C0": {
+        "lengthM": 339.95,
+        "reachesUsed": [
+          "R_T1U"
+        ],
+        "nodes": [
+          "STN::ST-XG",
+          "C0",
+          "STN::ST-C0"
+        ]
+      },
+      "XG>ST-DC": {
+        "lengthM": 434.82,
+        "reachesUsed": [
+          "R_T1U",
+          "R_T2"
+        ],
+        "nodes": [
+          "STN::ST-XG",
+          "C0",
+          "STN::ST-DC"
+        ]
+      },
+      "XG>ST-F1": {
+        "lengthM": 493.22,
+        "reachesUsed": [
+          "R_T1D",
+          "R_T1U"
+        ],
+        "nodes": [
+          "STN::ST-XG",
+          "C0",
+          "STN::ST-F1"
+        ]
+      },
+      "XG>ST-C1": {
+        "lengthM": 701.85,
+        "reachesUsed": [
+          "R_T1D",
+          "R_T1U"
+        ],
+        "nodes": [
+          "STN::ST-XG",
+          "C0",
+          "STN::ST-F1",
+          "C1",
+          "STN::ST-C1"
+        ]
+      },
+      "XG>ST-BY": {
+        "lengthM": 868.34,
+        "reachesUsed": [
+          "R_MU",
+          "R_T1D",
+          "R_T1U"
+        ],
+        "nodes": [
+          "STN::ST-XG",
+          "C0",
+          "STN::ST-F1",
+          "C1",
+          "STN::ST-BY"
+        ]
+      },
+      "XG>ST-QM": {
+        "lengthM": 896.56,
+        "reachesUsed": [
+          "R_MM",
+          "R_T1D",
+          "R_T1U"
+        ],
+        "nodes": [
+          "STN::ST-XG",
+          "C0",
+          "STN::ST-F1",
+          "C1",
+          "STN::ST-QM"
+        ]
+      },
+      "XG>ST-T3": {
+        "lengthM": 1231.16,
+        "reachesUsed": [
+          "R_MM",
+          "R_T1D",
+          "R_T1U",
+          "R_T3"
+        ],
+        "nodes": [
+          "STN::ST-XG",
+          "C0",
+          "STN::ST-F1",
+          "C1",
+          "C3",
+          "STN::ST-T3"
+        ]
+      },
+      "XG>ST-C3": {
+        "lengthM": 1045.55,
+        "reachesUsed": [
+          "R_MM",
+          "R_T1D",
+          "R_T1U"
+        ],
+        "nodes": [
+          "STN::ST-XG",
+          "C0",
+          "STN::ST-F1",
+          "C1",
+          "C3",
+          "STN::ST-C3"
+        ]
+      },
+      "XG>PIER-ARR": {
+        "lengthM": 1352.6,
+        "reachesUsed": [
+          "R_MD",
+          "R_MM",
+          "R_T1D",
+          "R_T1U"
+        ],
+        "nodes": [
+          "STN::ST-XG",
+          "C0",
+          "STN::ST-F1",
+          "C1",
+          "C3",
+          "STN::PIER-ARR"
+        ]
+      },
+      "XG>DOCK-RR1": {
+        "lengthM": 472.02,
+        "reachesUsed": [
+          "R_T1U",
+          "R_T2"
+        ],
+        "nodes": [
+          "STN::ST-XG",
+          "C0",
+          "STN::DOCK-RR1"
+        ]
+      },
+      "PIER>ST-XG": {
+        "lengthM": 1352.6,
+        "reachesUsed": [
+          "R_MD",
+          "R_MM",
+          "R_T1D",
+          "R_T1U"
+        ],
+        "nodes": [
+          "STN::PIER-ARR",
+          "C3",
+          "C1",
+          "STN::ST-F1",
+          "C0",
+          "STN::ST-XG"
+        ]
+      },
+      "PIER>ST-C0": {
+        "lengthM": 1012.66,
+        "reachesUsed": [
+          "R_MD",
+          "R_MM",
+          "R_T1D"
+        ],
+        "nodes": [
+          "STN::PIER-ARR",
+          "C3",
+          "C1",
+          "STN::ST-F1",
+          "C0",
+          "STN::ST-C0"
+        ]
+      },
+      "PIER>ST-DC": {
+        "lengthM": 1107.53,
+        "reachesUsed": [
+          "R_MD",
+          "R_MM",
+          "R_T1D",
+          "R_T2"
+        ],
+        "nodes": [
+          "STN::PIER-ARR",
+          "C3",
+          "C1",
+          "STN::ST-F1",
+          "C0",
+          "STN::ST-DC"
+        ]
+      },
+      "PIER>ST-F1": {
+        "lengthM": 859.39,
+        "reachesUsed": [
+          "R_MD",
+          "R_MM",
+          "R_T1D"
+        ],
+        "nodes": [
+          "STN::PIER-ARR",
+          "C3",
+          "C1",
+          "STN::ST-F1"
+        ]
+      },
+      "PIER>ST-C1": {
+        "lengthM": 650.75,
+        "reachesUsed": [
+          "R_MD",
+          "R_MM"
+        ],
+        "nodes": [
+          "STN::PIER-ARR",
+          "C3",
+          "C1",
+          "STN::ST-C1"
+        ]
+      },
+      "PIER>ST-BY": {
+        "lengthM": 817.23,
+        "reachesUsed": [
+          "R_MD",
+          "R_MM",
+          "R_MU"
+        ],
+        "nodes": [
+          "STN::PIER-ARR",
+          "C3",
+          "C1",
+          "STN::ST-BY"
+        ]
+      },
+      "PIER>ST-QM": {
+        "lengthM": 456.04,
+        "reachesUsed": [
+          "R_MD",
+          "R_MM"
+        ],
+        "nodes": [
+          "STN::PIER-ARR",
+          "C3",
+          "STN::ST-QM"
+        ]
+      },
+      "PIER>ST-T3": {
+        "lengthM": 492.66,
+        "reachesUsed": [
+          "R_MD",
+          "R_T3"
+        ],
+        "nodes": [
+          "STN::PIER-ARR",
+          "C3",
+          "STN::ST-T3"
+        ]
+      },
+      "PIER>ST-C3": {
+        "lengthM": 307.05,
+        "reachesUsed": [
+          "R_MD"
+        ],
+        "nodes": [
+          "STN::PIER-ARR",
+          "C3",
+          "STN::ST-C3"
+        ]
+      },
+      "PIER>PIER-ARR": {
+        "lengthM": 0.0,
+        "reachesUsed": [],
+        "nodes": [
+          "STN::PIER-ARR"
+        ]
+      },
+      "PIER>DOCK-RR1": {
+        "lengthM": 1144.73,
+        "reachesUsed": [
+          "R_MD",
+          "R_MM",
+          "R_T1D",
+          "R_T2"
+        ],
+        "nodes": [
+          "STN::PIER-ARR",
+          "C3",
+          "C1",
+          "STN::ST-F1",
+          "C0",
+          "STN::DOCK-RR1"
+        ]
+      }
+    },
+    "equal": true,
+    "hash": "5b959c5b29ca"
+  },
+  "independentRecompute": {
+    "networkReachCount": 7,
+    "stationCount": 11,
+    "dcToC0": {
+      "length": 94.88,
+      "nodes": [
+        "STN::ST-C0",
+        "C0",
+        "STN::ST-DC"
+      ],
+      "edges": [
+        {
+          "a": "STN::ST-C0",
+          "b": "C0",
+          "w": 0.0,
+          "kind": "attach",
+          "stationId": "ST-C0"
+        },
+        {
+          "a": "STN::ST-DC",
+          "b": "C0",
+          "w": 94.87589571696763,
+          "kind": "attach",
+          "stationId": "ST-DC",
+          "reachId": "R_T2"
+        }
+      ],
+      "reachesUsed": [
+        "R_T2"
+      ]
+    },
+    "dcToPier": {
+      "length": 1107.53,
+      "nodes": [
+        "STN::PIER-ARR",
+        "C3",
+        "C1",
+        "STN::ST-F1",
+        "C0",
+        "STN::ST-DC"
+      ],
+      "edges": [
+        {
+          "a": "STN::PIER-ARR",
+          "b": "C3",
+          "w": 307.05,
+          "kind": "attach",
+          "stationId": "PIER-ARR",
+          "reachId": "R_MD"
+        },
+        {
+          "a": "C1",
+          "b": "C3",
+          "w": 343.6987573985529,
+          "kind": "reach",
+          "reachId": "R_MM"
+        },
+        {
+          "a": "STN::ST-F1",
+          "b": "C1",
+          "w": 208.637019123668,
+          "kind": "attach",
+          "stationId": "ST-F1",
+          "reachId": "R_T1D"
+        },
+        {
+          "a": "STN::ST-F1",
+          "b": "C0",
+          "w": 153.27,
+          "kind": "attach",
+          "stationId": "ST-F1",
+          "reachId": "R_T1D"
+        },
+        {
+          "a": "STN::ST-DC",
+          "b": "C0",
+          "w": 94.87589571696763,
+          "kind": "attach",
+          "stationId": "ST-DC",
+          "reachId": "R_T2"
+        }
+      ],
+      "reachesUsed": [
+        "R_MD",
+        "R_MM",
+        "R_T1D",
+        "R_T2"
+      ]
+    },
+    "dcToXg": {
+      "length": 434.82,
+      "nodes": [
+        "STN::ST-XG",
+        "C0",
+        "STN::ST-DC"
+      ],
+      "edges": [
+        {
+          "a": "STN::ST-XG",
+          "b": "C0",
+          "w": 339.94670673008363,
+          "kind": "attach",
+          "stationId": "ST-XG",
+          "reachId": "R_T1U"
+        },
+        {
+          "a": "STN::ST-DC",
+          "b": "C0",
+          "w": 94.87589571696763,
+          "kind": "attach",
+          "stationId": "ST-DC",
+          "reachId": "R_T2"
+        }
+      ],
+      "reachesUsed": [
+        "R_T1U",
+        "R_T2"
+      ]
+    },
+    "pierXgToPier": {
+      "length": 1352.6,
+      "nodes": [
+        "STN::ST-XG",
+        "C0",
+        "STN::ST-F1",
+        "C1",
+        "C3",
+        "STN::PIER-ARR"
+      ],
+      "edges": [
+        {
+          "a": "STN::ST-XG",
+          "b": "C0",
+          "w": 339.94670673008363,
+          "kind": "attach",
+          "stationId": "ST-XG",
+          "reachId": "R_T1U"
+        },
+        {
+          "a": "STN::ST-F1",
+          "b": "C0",
+          "w": 153.27,
+          "kind": "attach",
+          "stationId": "ST-F1",
+          "reachId": "R_T1D"
+        },
+        {
+          "a": "STN::ST-F1",
+          "b": "C1",
+          "w": 208.637019123668,
+          "kind": "attach",
+          "stationId": "ST-F1",
+          "reachId": "R_T1D"
+        },
+        {
+          "a": "C1",
+          "b": "C3",
+          "w": 343.6987573985529,
+          "kind": "reach",
+          "reachId": "R_MM"
+        },
+        {
+          "a": "STN::PIER-ARR",
+          "b": "C3",
+          "w": 307.05,
+          "kind": "attach",
+          "stationId": "PIER-ARR",
+          "reachId": "R_MD"
+        }
+      ],
+      "reachesUsed": [
+        "R_MD",
+        "R_MM",
+        "R_T1D",
+        "R_T1U"
+      ]
+    },
+    "pythonRdpT2Eps140LengthM": 132.06
+  },
+  "artifacts": [
+    {
+      "path": "docs/atlas-sheets/atlas-sheet-01.svg",
+      "bytes": 3873,
+      "xmlValid": true,
+      "missingStrings": []
+    },
+    {
+      "path": "docs/atlas-sheets/atlas-sheet-02.svg",
+      "bytes": 6229,
+      "xmlValid": true,
+      "missingStrings": []
+    },
+    {
+      "path": "docs/atlas-sheets/atlas-sheet-03.svg",
+      "bytes": 8091,
+      "xmlValid": true,
+      "missingStrings": []
+    },
+    {
+      "path": "docs/atlas-sheets/atlas-sheet-04.svg",
+      "bytes": 3932,
+      "xmlValid": true,
+      "missingStrings": []
+    },
+    {
+      "path": "docs/atlas-sheets/atlas-imposition.svg",
+      "bytes": 18031,
+      "xmlValid": true,
+      "missingStrings": []
+    },
+    {
+      "path": "docs/atlas-sheets/atlas-paper-proof.svg",
+      "bytes": 21763,
+      "xmlValid": true,
+      "missingStrings": []
+    },
+    {
+      "path": "docs/atlas-sheets/atlas-sheet-01.svg",
+      "bytes": 3873,
+      "xmlValid": true,
+      "missingStrings": []
+    },
+    {
+      "path": "docs/atlas-sheets/atlas-sheet-02.svg",
+      "bytes": 6229,
+      "xmlValid": true,
+      "missingStrings": []
+    },
+    {
+      "path": "docs/atlas-sheets/atlas-sheet-03.svg",
+      "bytes": 8091,
+      "xmlValid": true,
+      "missingStrings": []
+    },
+    {
+      "path": "docs/atlas-sheets/atlas-sheet-04.svg",
+      "bytes": 3932,
+      "xmlValid": true,
+      "missingStrings": []
+    }
+  ]
+}
